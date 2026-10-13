@@ -106,6 +106,13 @@
   </table>
 {% endfor %}
 
+{% if whiteboardPreview %}
+  <section class='no-break'>
+    <h3>{{ 'Whiteboard'|trans }}</h3>
+    <img class='whiteboard-image' src='data:image/png;base64,{{ whiteboardPreview }}' alt='{{ 'Whiteboard'|trans }}' />
+  </section>
+{% endif %}
+
 {% if entityData.metadata %}
 <section class='no-break no-list-style'>
   {{ entityData.metadata|formatMetadata }}
@@ -219,13 +226,6 @@
         {% endfor %}
       </div>
     {% endfor %}
-  </section>
-{% endif %}
-
-{% if whiteboardPreview %}
-  <section class='no-break'>
-    <h3>{{ 'Whiteboard'|trans }}</h3>
-    <img class='whiteboard-image' src='data:image/png;base64,{{ whiteboardPreview }}' alt='{{ 'Whiteboard'|trans }}' />
   </section>
 {% endif %}
 
