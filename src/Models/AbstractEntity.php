@@ -1197,6 +1197,7 @@ abstract class AbstractEntity extends AbstractRest
         LinksFactory::getContainersLinks($linkEntity)->duplicate($sourceId, $newId, fromTemplate: $fromTemplate, toTemplate: $toTemplate);
         $stepsMap = new Steps($sourceEntity)->duplicate($fresh, $sourceId, $newId);
         new Reactions($sourceEntity)->duplicate($fresh);
+        new Whiteboard($sourceEntity)->duplicate($fresh, $sourceId, $newId);
         // step links in the body point at the source entry and its steps: point them at the copy
         $body = (string) $fresh->entityData['body'];
         if ($stepsMap !== array() && str_contains($body, 'highlightstep')) {

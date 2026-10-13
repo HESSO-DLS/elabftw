@@ -82,6 +82,7 @@ use Elabftw\Models\Todolist;
 use Elabftw\Models\UnfinishedSteps;
 use Elabftw\Models\UploadGroups;
 use Elabftw\Models\Uploads;
+use Elabftw\Models\Whiteboard;
 use Elabftw\Models\UserRequestActions;
 use Elabftw\Models\Users2Rors;
 use Elabftw\Models\UsersWebhooks;
@@ -463,6 +464,7 @@ final class Apiv2Controller extends AbstractApiController
                 ApiSubModels::Tags => new Tags($this->Model, $this->subId),
                 ApiSubModels::UploadGroups => new UploadGroups($this->Model, $this->subId),
                 ApiSubModels::Uploads => new Uploads($this->Model, $this->subId),
+                ApiSubModels::Whiteboard => new Whiteboard($this->Model, $this->subId),
                 default => throw new InvalidApiSubModelException(ApiEndpoint::from($this->Model->entityType->value)),
             };
         }

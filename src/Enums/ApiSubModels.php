@@ -49,6 +49,7 @@ enum ApiSubModels: string
     case UploadGroups = 'upload_groups';
     case Uploads = 'uploads';
     case Webhooks = 'webhooks';
+    case Whiteboard = 'whiteboard';
 
     public static function validSubModelsForEndpoint(ApiEndpoint $apiEndpoint): array
     {
@@ -85,6 +86,7 @@ enum ApiSubModels: string
                 self::Tags,
                 self::UploadGroups,
                 self::Uploads,
+                self::Whiteboard,
             ),
         );
     }

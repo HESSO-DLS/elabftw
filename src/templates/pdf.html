@@ -222,6 +222,13 @@
   </section>
 {% endif %}
 
+{% if whiteboardPreview %}
+  <section class='no-break'>
+    <h3>{{ 'Whiteboard'|trans }}</h3>
+    <img class='whiteboard-image' src='data:image/png;base64,{{ whiteboardPreview }}' alt='{{ 'Whiteboard'|trans }}' />
+  </section>
+{% endif %}
+
 {% set stepGroups = entityData.step_groups|default([]) %}
 {% if entityData.steps or stepGroups %}
   <section class='no-break'>
