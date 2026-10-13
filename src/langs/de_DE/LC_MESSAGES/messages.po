@@ -1,3 +1,4 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: elabftw\n"
@@ -11,8 +12,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.9\n"
-"X-Poedit-Mapping: php=gettext:PHP;html=twig\n"
 "X-Poedit-Basepath: ../../../..\n"
+"X-Poedit-Mapping: php=gettext:PHP;html=twig\n"
 "X-Poedit-SearchPath-0: src\n"
 "X-Poedit-SearchPath-1: web\n"
 "X-Poedit-SearchPathExcluded-0: web/assets\n"
@@ -29,9 +30,7 @@ msgstr "Nein"
 msgid "A mandatory field is missing!"
 msgstr "Ein Pflichtfeld fehlt!"
 
-#: src/templates/login-full.html:120 src/templates/register.html:45
-#: src/templates/sysconfig.html:310 src/templates/sysconfig.html:1064
-#: src/templates/view-edit-toolbar.html:24
+#: src/templates/login-full.html:120 src/templates/register.html:45 src/templates/sysconfig.html:310 src/templates/sysconfig.html:1064 src/templates/view-edit-toolbar.html:24
 msgid "Password"
 msgstr "Passwort"
 
@@ -55,11 +54,9 @@ msgstr[1] "Experimente"
 
 #: src/Elabftw/i18n4Js.php:209 src/Enums/Scope.php:36 web/team.php:37
 msgid "Team"
-msgstr "Team"
+msgstr "Organisation"
 
-#: src/templates/changelog-table.html:4
-#: src/templates/field-builder-modal.html:59 src/templates/pdf.html:32
-#: src/templates/ucp.html:85
+#: src/templates/changelog-table.html:4 src/templates/field-builder-modal.html:59 src/templates/pdf.html:32 src/templates/ucp.html:85
 msgid "Date"
 msgstr "Datum"
 
@@ -79,8 +76,7 @@ msgstr "Bearbeiten"
 msgid "Save"
 msgstr "Speichern"
 
-#: src/Elabftw/i18n4Js.php:192
-#: web/app/controllers/SortableAjaxController.php:49
+#: src/Elabftw/i18n4Js.php:192 web/app/controllers/SortableAjaxController.php:49
 msgid "Saved"
 msgstr "Gespeichert"
 
@@ -96,13 +92,7 @@ msgstr "Aktion"
 msgid "Shortcut"
 msgstr "Tastenkürzel"
 
-#: src/templates/admin.html:174
-#: src/templates/categories-status-index.macro.html:10
-#: src/templates/categories-status-index.macro.html:84
-#: src/templates/create-new.html:3 src/templates/editusers.html:83
-#: src/templates/export-modal.html:100 src/templates/register.html:48
-#: src/templates/sysconfig.html:26 src/templates/ucp.html:146
-#: src/templates/ucp.html:156
+#: src/templates/admin.html:174 src/templates/categories-status-index.macro.html:10 src/templates/categories-status-index.macro.html:84 src/templates/create-new.html:3 src/templates/editusers.html:83 src/templates/export-modal.html:100 src/templates/register.html:48 src/templates/sysconfig.html:26 src/templates/ucp.html:146 src/templates/ucp.html:156
 msgid "Create"
 msgstr "Erstellen"
 
@@ -126,10 +116,7 @@ msgstr "Benutzer"
 msgid "Save new password"
 msgstr "Neues Passwort speichern"
 
-#: src/Elabftw/i18n4Js.php:100 src/Import/Eln.php:352
-#: src/Models/AbstractStatus.php:65 src/Models/Experiments.php:65
-#: src/Models/Items.php:72 src/Models/TeamGroups.php:54
-#: src/Models/Templates.php:61 src/Services/Filter.php:130
+#: src/Elabftw/i18n4Js.php:100 src/Import/Eln.php:352 src/Models/AbstractStatus.php:65 src/Models/Experiments.php:65 src/Models/Items.php:72 src/Models/TeamGroups.php:54 src/Models/Templates.php:61 src/Services/Filter.php:130
 msgid "Untitled"
 msgstr "Unbenannt"
 
@@ -157,8 +144,7 @@ msgstr "Gehen Sie zurück zur Anmeldeseite"
 msgid "Create your account"
 msgstr "Eigenes Konto erstellen"
 
-#: src/templates/admin.html:475 src/templates/revisions.html:33
-#: src/templates/show.html:531
+#: src/templates/admin.html:475 src/templates/revisions.html:33 src/templates/show.html:531
 msgid "Restore"
 msgstr "Wiederherstellen"
 
@@ -174,10 +160,7 @@ msgstr "Nicht bewertet"
 msgid "Server"
 msgstr "Server"
 
-#: src/templates/show.html:527 src/templates/sysconfig.html:53
-#: src/templates/view-edit-toolbar.html:55
-#: src/templates/view-edit-toolbar.html:79
-#: src/templates/view-edit-toolbar.html:220
+#: src/templates/show.html:527 src/templates/sysconfig.html:53 src/templates/view-edit-toolbar.html:55 src/templates/view-edit-toolbar.html:79 src/templates/view-edit-toolbar.html:220
 msgid "Timestamp"
 msgstr "Zeitstempel"
 
@@ -185,9 +168,7 @@ msgstr "Zeitstempel"
 msgid "Security"
 msgstr "Sicherheit"
 
-#: src/templates/admin.html:50 src/templates/sysconfig.html:69
-#: src/templates/team.html:5 src/templates/team.html:15
-#: src/templates/team.html:17
+#: src/templates/admin.html:50 src/templates/sysconfig.html:69 src/templates/team.html:5 src/templates/team.html:15 src/templates/team.html:17
 msgid "Members"
 msgstr "Mitglieder"
 
@@ -227,8 +208,7 @@ msgstr "Ändern Sie Ihr Passwort"
 msgid "New password"
 msgstr "Neues Passwort"
 
-#: src/templates/footer.html:57 src/templates/sysconfig.html:97
-#: src/templates/ucp.html:49
+#: src/templates/footer.html:57 src/templates/sysconfig.html:97 src/templates/ucp.html:49
 msgid "Language"
 msgstr "Sprache"
 
@@ -252,8 +232,7 @@ msgstr "Element löschen?"
 msgid "No statistics available yet."
 msgstr "Keine Statistik vorhanden."
 
-#: src/templates/show.html:332 src/templates/show.html:333
-#: src/templates/show.html:336
+#: src/templates/show.html:332 src/templates/show.html:333 src/templates/show.html:336
 msgid "Filter status"
 msgstr "Status filtern"
 
@@ -261,8 +240,7 @@ msgstr "Status filtern"
 msgid "Tags"
 msgstr "Tags"
 
-#: src/templates/admin.html:300 src/templates/admin.html:304
-#: src/templates/edit-tags.html:11 src/templates/show.html:578
+#: src/templates/admin.html:300 src/templates/admin.html:304 src/templates/edit-tags.html:11 src/templates/show.html:578
 msgid "Add a tag"
 msgstr "Tag hinzufügen"
 
@@ -292,7 +270,7 @@ msgstr "Powered by"
 
 #: src/Elabftw/i18n4Js.php:210
 msgid "Teams"
-msgstr "Teams"
+msgstr "Organisationen"
 
 #: src/templates/ts-config.html:48
 msgid "URL for external timestamping service:"
@@ -302,8 +280,7 @@ msgstr "URL des externen Zeitstempeldienstes:"
 msgid "Registration successful :)<br>Your account must now be validated by an admin.<br>You will receive an email when it is done."
 msgstr "Registrierung erfolgreich :)<br>Ihr Zugang muss nun durch einen Administrator aktiviert werden.<br>Sie werden eine E-Mail erhalten, sobald dies geschehen ist."
 
-#: src/templates/pdf.html:186 src/templates/profile.html:185
-#: src/templates/uploads.html:29
+#: src/templates/pdf.html:186 src/templates/profile.html:185 src/templates/uploads.html:29
 msgid "Attached file"
 msgid_plural "Attached files"
 msgstr[0] "Angehängte Datei"
@@ -333,9 +310,7 @@ msgstr "Verschiedenes"
 msgid "seconds"
 msgstr "Sekunden"
 
-#: src/templates/profile.html:128 src/templates/profile.html:129
-#: src/templates/show.html:459 src/templates/show.html:461
-#: src/templates/ucp.html:94
+#: src/templates/profile.html:128 src/templates/profile.html:129 src/templates/show.html:459 src/templates/show.html:461 src/templates/ucp.html:94
 msgid "Sort"
 msgstr "Sortieren"
 
@@ -351,10 +326,7 @@ msgstr "Das neue Password wurde eingefügt. Sie können sich jetzt anmelden."
 msgid "Send a test email"
 msgstr "Test-E-Mail versenden"
 
-#: src/templates/bookings-email-modal.html:27
-#: src/templates/onboarding-email-modal.html:20
-#: src/templates/sysconfig.html:480 src/templates/sysconfig.html:547
-#: src/templates/team.html:71
+#: src/templates/bookings-email-modal.html:27 src/templates/onboarding-email-modal.html:20 src/templates/sysconfig.html:480 src/templates/sysconfig.html:547 src/templates/team.html:71
 msgid "Send"
 msgstr "Versenden"
 
@@ -374,9 +346,7 @@ msgstr "Absteigend"
 msgid "ASC"
 msgstr "Aufsteigend"
 
-#: src/templates/categories-status-index.macro.html:34
-#: src/templates/categories-status-index.macro.html:74
-#: src/templates/edit.html:154
+#: src/templates/categories-status-index.macro.html:34 src/templates/categories-status-index.macro.html:74 src/templates/edit.html:154
 msgid "Color"
 msgstr "Farbe"
 
@@ -438,11 +408,11 @@ msgstr "Bestätigen"
 
 #: src/templates/profile.html:37 src/templates/view-permissions-details.html:14
 msgid "Groups"
-msgstr "Gruppen"
+msgstr "Projektteams"
 
 #: src/templates/admin.html:67
 msgid "Configure your Team"
-msgstr "Ihr Team konfigurieren"
+msgstr "Ihre Organisation konfigurieren"
 
 #: src/templates/change-pass.html:13
 msgid "characters minimum"
@@ -500,10 +470,7 @@ msgstr "Über Ihre Institution anmelden"
 msgid "Generate an API Key"
 msgstr "Erstelle API-Schlüssel"
 
-#: src/templates/duplicate-modal.html:34
-#: src/templates/interface-buttons.html:10
-#: src/templates/upload-dropdown-menu.html:41
-#: src/templates/view-edit-toolbar.html:192
+#: src/templates/duplicate-modal.html:34 src/templates/interface-buttons.html:10 src/templates/upload-dropdown-menu.html:41 src/templates/view-edit-toolbar.html:192
 msgid "Duplicate"
 msgstr "Duplizieren"
 
@@ -511,8 +478,7 @@ msgstr "Duplizieren"
 msgid "Next step"
 msgstr "Nächster Schritt"
 
-#: src/templates/steps-edit.html:100 src/templates/steps-edit.html:102
-#: src/templates/steps-edit.html:104
+#: src/templates/steps-edit.html:100 src/templates/steps-edit.html:102 src/templates/steps-edit.html:104
 msgid "Add a step"
 msgstr "Einen Schritt hinzufügen"
 
@@ -524,8 +490,7 @@ msgstr "Etwas zeichnen"
 msgid "Clear"
 msgstr "Zurücksetzen"
 
-#: src/templates/sysconfig.html:320 src/templates/sysconfig.html:521
-#: src/templates/sysconfig.html:1074 src/templates/ts-config.html:39
+#: src/templates/sysconfig.html:320 src/templates/sysconfig.html:521 src/templates/sysconfig.html:1074 src/templates/ts-config.html:39
 msgid "A password is already set."
 msgstr "Ein Passwort wurde bereits festgelegt."
 
@@ -533,11 +498,7 @@ msgstr "Ein Passwort wurde bereits festgelegt."
 msgid "Use default"
 msgstr "Standard verwenden"
 
-#: src/templates/pdf.html:210 src/templates/scheduler-event-edit-modal.html:4
-#: src/templates/scheduler-pick-items-modal.html:18
-#: src/templates/scheduler-review-picked-items-modal.html:16
-#: src/templates/team.html:99 src/templates/team.html:122
-#: src/templates/ucp.html:87 src/templates/uploads.html:66
+#: src/templates/pdf.html:210 src/templates/scheduler-event-edit-modal.html:4 src/templates/scheduler-pick-items-modal.html:18 src/templates/scheduler-review-picked-items-modal.html:16 src/templates/team.html:99 src/templates/team.html:122 src/templates/ucp.html:87 src/templates/uploads.html:66
 msgid "Comment"
 msgid_plural "Comments"
 msgstr[0] "Kommentar"
@@ -627,8 +588,7 @@ msgstr "Maximale Größe für hochgeladene Dateien"
 msgid "Timezone"
 msgstr "Zeitzone"
 
-#: src/templates/json-editor.html:48 src/templates/profile.html:6
-#: src/templates/sysconfig.html:327 src/templates/sysconfig.html:657
+#: src/templates/json-editor.html:48 src/templates/profile.html:6 src/templates/sysconfig.html:327 src/templates/sysconfig.html:657
 msgid "Information"
 msgstr "Information"
 
@@ -640,62 +600,7 @@ msgstr "abgeschlossen"
 msgid "commented"
 msgstr "kommentiert"
 
-#: src/templates/about-elabftw-modal.html:7
-#: src/templates/about-elabftw-modal.html:20
-#: src/templates/add-container-modal.html:7
-#: src/templates/add-container-modal.html:45 src/templates/base.html:103
-#: src/templates/base.html:110 src/templates/booking-params-modal.html:7
-#: src/templates/booking-params-modal.html:100
-#: src/templates/bookings-email-modal.html:6
-#: src/templates/categories-status-index.macro.html:61
-#: src/templates/create-compound-modal.html:8
-#: src/templates/create-new-modal.html:11 src/templates/duplicate-modal.html:7
-#: src/templates/edit-compound-modal.html:41
-#: src/templates/edit-user-modal.html:9
-#: src/templates/export-menu-dspace-modal.html:7
-#: src/templates/export-menu.html:7 src/templates/export-menu.html:28
-#: src/templates/export-menu.html:62 src/templates/export-modal.html:7
-#: src/templates/export-modal.html:99 src/templates/favtags-panel.html:2
-#: src/templates/field-builder-modal.html:11
-#: src/templates/field-builder-modal.html:154
-#: src/templates/field-builder-modal.html:168
-#: src/templates/field-builder-modal.html:202 src/templates/footer.html:52
-#: src/templates/idp-certs-modal.html:7 src/templates/idp-certs-modal.html:70
-#: src/templates/idp-endpoints-modal.html:7
-#: src/templates/idp-endpoints-modal.html:78 src/templates/idp-modal.html:7
-#: src/templates/import-pubchem-modal.html:7
-#: src/templates/import-pubchem-modal.html:56 src/templates/login-base.html:11
-#: src/templates/login-base.html:25 src/templates/move-container-modal.html:7
-#: src/templates/move-container-modal.html:18
-#: src/templates/move-storage-modal.html:7
-#: src/templates/move-storage-modal.html:21
-#: src/templates/onboarding-email-modal.html:6
-#: src/templates/ownership-transfer-modal.html:19
-#: src/templates/ownership-transfer-modal.html:57
-#: src/templates/permissions-edit-modal.html:39
-#: src/templates/permissions-edit-modal.html:144
-#: src/templates/procurement-params-modal.html:7
-#: src/templates/procurement-params-modal.html:47
-#: src/templates/register.html:14 src/templates/register.html:22
-#: src/templates/scheduler-event-edit-modal.html:20
-#: src/templates/scheduler-event-modal.html:6
-#: src/templates/scheduler-exports-modal.html:6
-#: src/templates/scheduler-exports-modal.html:25
-#: src/templates/scheduler-pick-items-modal.html:6
-#: src/templates/scheduler-review-picked-items-modal.html:6
-#: src/templates/scheduler-settings-modal.html:6
-#: src/templates/scheduler-settings-modal.html:19
-#: src/templates/search-help-modal.html:6
-#: src/templates/search-help-modal.html:218
-#: src/templates/selected-entities-delete-modal.html:6
-#: src/templates/sysconfig.html:15 src/templates/todolist-panel.html:2
-#: src/templates/ucp.html:19 src/templates/uploads.html:10
-#: src/templates/uploads.html:18 src/templates/view-edit-toolbar.html:7
-#: src/templates/view-edit-toolbar.html:29
-#: src/templates/view-edit-toolbar.html:44
-#: src/templates/view-edit-toolbar.html:67
-#: src/templates/view-edit-toolbar.html:91
-#: src/templates/view-edit-toolbar.html:141
+#: src/templates/about-elabftw-modal.html:7 src/templates/about-elabftw-modal.html:20 src/templates/add-container-modal.html:7 src/templates/add-container-modal.html:45 src/templates/base.html:103 src/templates/base.html:110 src/templates/booking-params-modal.html:7 src/templates/booking-params-modal.html:100 src/templates/bookings-email-modal.html:6 src/templates/categories-status-index.macro.html:61 src/templates/create-compound-modal.html:8 src/templates/create-new-modal.html:11 src/templates/duplicate-modal.html:7 src/templates/edit-compound-modal.html:41 src/templates/edit-user-modal.html:9 src/templates/export-menu-dspace-modal.html:7 src/templates/export-menu.html:7 src/templates/export-menu.html:28 src/templates/export-menu.html:62 src/templates/export-modal.html:7 src/templates/export-modal.html:99 src/templates/favtags-panel.html:2 src/templates/field-builder-modal.html:11 src/templates/field-builder-modal.html:154 src/templates/field-builder-modal.html:168 src/templates/field-builder-modal.html:202 src/templates/footer.html:52 src/templates/idp-certs-modal.html:7 src/templates/idp-certs-modal.html:70 src/templates/idp-endpoints-modal.html:7 src/templates/idp-endpoints-modal.html:78 src/templates/idp-modal.html:7 src/templates/import-pubchem-modal.html:7 src/templates/import-pubchem-modal.html:56 src/templates/login-base.html:11 src/templates/login-base.html:25 src/templates/move-container-modal.html:7 src/templates/move-container-modal.html:18 src/templates/move-storage-modal.html:7 src/templates/move-storage-modal.html:21 src/templates/onboarding-email-modal.html:6 src/templates/ownership-transfer-modal.html:19 src/templates/ownership-transfer-modal.html:57 src/templates/permissions-edit-modal.html:39 src/templates/permissions-edit-modal.html:144 src/templates/procurement-params-modal.html:7 src/templates/procurement-params-modal.html:47 src/templates/register.html:14 src/templates/register.html:22 src/templates/scheduler-event-edit-modal.html:20 src/templates/scheduler-event-modal.html:6 src/templates/scheduler-exports-modal.html:6 src/templates/scheduler-exports-modal.html:25 src/templates/scheduler-pick-items-modal.html:6 src/templates/scheduler-review-picked-items-modal.html:6 src/templates/scheduler-settings-modal.html:6 src/templates/scheduler-settings-modal.html:19 src/templates/search-help-modal.html:6 src/templates/search-help-modal.html:218 src/templates/selected-entities-delete-modal.html:6 src/templates/sysconfig.html:15 src/templates/todolist-panel.html:2 src/templates/ucp.html:19 src/templates/uploads.html:10 src/templates/uploads.html:18 src/templates/view-edit-toolbar.html:7 src/templates/view-edit-toolbar.html:29 src/templates/view-edit-toolbar.html:44 src/templates/view-edit-toolbar.html:67 src/templates/view-edit-toolbar.html:91 src/templates/view-edit-toolbar.html:141
 msgid "Close"
 msgstr "Schließen"
 
@@ -713,20 +618,15 @@ msgstr "Tag-Manager"
 
 #: src/templates/admin.html:311
 msgid "Manage tags of the team"
-msgstr "Tags des Teams verwalten"
+msgstr "Tags der Organisation verwalten"
 
 #: src/templates/show.html:160
 msgid "Select number of stars"
 msgstr "Anzahl der Sterne auswählen"
 
-#: src/templates/login-full.html:24 src/templates/login-full.html:26
-#: src/templates/login-full.html:61 src/templates/login-full.html:63
-#: src/templates/login-full.html:201 src/templates/login-full.html:204
-#: src/templates/ownership-transfer-modal.html:28
-#: src/templates/ownership-transfer-modal.html:31
-#: src/templates/register.html:43
+#: src/templates/login-full.html:24 src/templates/login-full.html:26 src/templates/login-full.html:61 src/templates/login-full.html:63 src/templates/login-full.html:201 src/templates/login-full.html:204 src/templates/ownership-transfer-modal.html:28 src/templates/ownership-transfer-modal.html:31 src/templates/register.html:43
 msgid "Select a team"
-msgstr "Wählen Sie ein Team"
+msgstr "Wählen Sie eine Organisation"
 
 #: src/templates/register.html:13
 msgid "Privacy policy"
@@ -768,8 +668,7 @@ msgstr "Diesen Tag löschen?"
 msgid "by"
 msgstr "von"
 
-#: src/templates/scheduler-pick-items-modal.html:5
-#: src/templates/view-edit-toolbar.html:199
+#: src/templates/scheduler-pick-items-modal.html:5 src/templates/view-edit-toolbar.html:199
 msgid "Book item"
 msgstr "Ressource reservieren"
 
@@ -785,16 +684,11 @@ msgstr "API-Schlüssel"
 msgid "Existing keys"
 msgstr "Bestehende Schlüssel"
 
-#: src/templates/edit.html:133 src/templates/ucp.html:509
-#: src/templates/ucp.html:529 src/templates/ucp.html:540
-#: src/templates/view.html:165
+#: src/templates/edit.html:133 src/templates/ucp.html:509 src/templates/ucp.html:529 src/templates/ucp.html:540 src/templates/view.html:165
 msgid "Permissions"
 msgstr "Berechtigungen"
 
-#: src/templates/profile.html:121 src/templates/profile.html:149
-#: src/templates/profile.html:158 src/templates/sysconfig.html:364
-#: src/templates/ucp.html:530 src/templates/ucp.html:541
-#: src/templates/uploads.html:67
+#: src/templates/profile.html:121 src/templates/profile.html:149 src/templates/profile.html:158 src/templates/sysconfig.html:364 src/templates/ucp.html:530 src/templates/ucp.html:541 src/templates/uploads.html:67
 msgid "Creation date"
 msgstr "Erstellungsdatum"
 
@@ -810,15 +704,11 @@ msgstr "Schreibgeschützt"
 msgid "Create new key"
 msgstr "Neuen Schlüssel erstellen"
 
-#: src/templates/bookings-email-modal.html:19
-#: src/templates/onboarding-email.html:13
-#: src/templates/onboarding-email.html:56 src/templates/team.html:65
+#: src/templates/bookings-email-modal.html:19 src/templates/onboarding-email.html:13 src/templates/onboarding-email.html:56 src/templates/team.html:65
 msgid "Subject"
 msgstr "Betreff"
 
-#: src/templates/onboarding-email.html:25
-#: src/templates/onboarding-email.html:68 src/templates/sysconfig.html:1231
-#: src/templates/team.html:67
+#: src/templates/onboarding-email.html:25 src/templates/onboarding-email.html:68 src/templates/sysconfig.html:1231 src/templates/team.html:67
 msgid "Content"
 msgstr "Inhalt"
 
@@ -830,8 +720,7 @@ msgstr "Registrierung ist deaktiviert."
 msgid "Email provided is invalid."
 msgstr "Die angegebene E-Mail-Adresse ist ungültig."
 
-#: src/Params/ContentParams.php:48 src/Params/StepParams.php:43
-#: src/Params/TagParam.php:41
+#: src/Params/ContentParams.php:48 src/Params/StepParams.php:43 src/Params/TagParam.php:41
 msgid "Input is too short! (minimum: %d)"
 msgstr "Die Eingabe ist zu kurz! (minimum: %d)"
 
@@ -851,13 +740,11 @@ msgstr "Ankündigung"
 msgid "The following text will be displayed to all users on all pages while it's active."
 msgstr "Der folgende Text wird allen Benutzern auf jeder Seite angezeigt, solange dieser aktiv ist."
 
-#: src/templates/pdf.html:174 src/templates/steps-edit.html:2
-#: src/templates/steps-view.html:5
+#: src/templates/pdf.html:174 src/templates/steps-edit.html:2 src/templates/steps-view.html:5
 msgid "Steps"
 msgstr "Schritte"
 
-#: src/templates/profile.html:135 src/templates/profile.html:136
-#: src/templates/show.html:485 src/templates/show.html:487
+#: src/templates/profile.html:135 src/templates/profile.html:136 src/templates/show.html:485 src/templates/show.html:487
 msgid "Results per page"
 msgstr "Ergebnisse pro Seite"
 
@@ -909,8 +796,7 @@ msgstr "Füge Benutzer hinzu"
 msgid "Edit event"
 msgstr "Buchung bearbeiten"
 
-#: src/templates/scheduler-event-view-modal.html:18
-#: src/templates/scheduler-event-view-modal.html:44
+#: src/templates/scheduler-event-view-modal.html:18 src/templates/scheduler-event-view-modal.html:44
 msgid "Unbind"
 msgstr "Lösen"
 
@@ -918,8 +804,7 @@ msgstr "Lösen"
 msgid "Bind an experiment"
 msgstr "Experiment anheften"
 
-#: src/templates/scheduler-event-view-modal.html:32
-#: src/templates/scheduler-event-view-modal.html:58
+#: src/templates/scheduler-event-view-modal.html:32 src/templates/scheduler-event-view-modal.html:58
 msgid "Attach"
 msgstr "Anfügen"
 
@@ -935,9 +820,7 @@ msgstr "Nur E-Mail-Adressen mit @%s sind berechtigt sich zu registrieren"
 msgid "Password must contain at least %d characters."
 msgstr "Das Passwort muss mindestes %d Zeichen enthalten."
 
-#: src/templates/steps-edit.html:56 src/templates/ucp.html:441
-#: src/templates/upload-dropdown-menu.html:26
-#: src/templates/view-edit-toolbar.html:292
+#: src/templates/steps-edit.html:56 src/templates/ucp.html:441 src/templates/upload-dropdown-menu.html:26 src/templates/view-edit-toolbar.html:292
 msgid "More options"
 msgstr "Weitere Optionen"
 
@@ -963,7 +846,7 @@ msgstr "Noch kein Benutzerkonto? Jetzt %sregistrieren%s!"
 
 #: src/templates/login-full.html:91
 msgid "Your account is linked to several teams. Select in which team you want to log in"
-msgstr "Ihr Benutzer ist mehreren Teams zugewiesen. Bitte wählen Sie aus, in welchem ​​Team Sie sich anmelden möchten"
+msgstr "Ihr Benutzer ist mehreren Organisationen zugewiesen. Bitte wählen Sie aus, in welcher Organisation Sie sich anmelden möchten"
 
 #: src/Exceptions/InvalidCredentialsException.php:33
 msgid "Invalid email/password combination."
@@ -971,7 +854,7 @@ msgstr "E-Mail/Passwort-Kombination ungültig."
 
 #: src/Elabftw/i18n4Js.php:55
 msgid "Add team"
-msgstr "Team hinzufügen"
+msgstr "Organisation hinzufügen"
 
 #: web/login.php:135
 msgid "Your session expired."
@@ -1037,12 +920,7 @@ msgstr "Das Setzen eines niedrigen Wertes hilft, die Datenbankgröße klein zu h
 msgid "External authentication mapping"
 msgstr "Abbildung der externen Authentifizierung"
 
-#: src/templates/compounds-view-edit.html:2 src/templates/edit.html:133
-#: src/templates/steps-view.html:5 src/templates/storage-view-edit.html:5
-#: src/templates/todolist-panel.html:4 src/templates/todolist-panel.html:28
-#: src/templates/todolist-panel.html:35 src/templates/uploads.html:28
-#: src/templates/view.html:140 src/templates/view.html:165
-#: src/templates/view.html:173
+#: src/templates/compounds-view-edit.html:2 src/templates/edit.html:133 src/templates/steps-view.html:5 src/templates/storage-view-edit.html:5 src/templates/todolist-panel.html:4 src/templates/todolist-panel.html:28 src/templates/todolist-panel.html:35 src/templates/uploads.html:28 src/templates/view.html:140 src/templates/view.html:165 src/templates/view.html:173
 msgid "Toggle visibility"
 msgstr "Sichtbarkeit umschalten"
 
@@ -1060,7 +938,7 @@ msgstr "Dateikommentar"
 
 #: src/Models/Notifications/SelfNeedValidation.php:35
 msgid "Hi. Your account has been created but it is currently inactive (you cannot log in). The team admin has been notified and will validate your account. You will receive an email when it is done."
-msgstr "Hallo. Ihr Benutzerkonto wurde erstellt, ist aber zurzeit inaktiv (Sie können sich nicht anmelden). Der Team-Administrator wurde benachrichtigt und wird Ihr Benutzerkonto bestätigen. Sie werden eine E-Mail erhalten, sobald dies erledigt ist."
+msgstr "Hallo. Ihr Benutzerkonto wurde erstellt, ist aber zurzeit inaktiv (Sie können sich nicht anmelden). Der Organisations-Administrator wurde benachrichtigt und wird Ihr Benutzerkonto bestätigen. Sie werden eine E-Mail erhalten, sobald dies erledigt ist."
 
 #: src/templates/sysconfig.html:576
 msgid "You can add several domains by separating them with a comma."
@@ -1086,8 +964,7 @@ msgstr "Unerledigte Schritte"
 msgid "Please wait…"
 msgstr "Bitte warten…"
 
-#: src/templates/json-editor.html:17 src/templates/json-editor.html:20
-#: src/templates/profile.html:182
+#: src/templates/json-editor.html:17 src/templates/json-editor.html:20 src/templates/profile.html:182
 msgid "Import from file"
 msgstr "Aus Datei importieren"
 
@@ -1143,8 +1020,7 @@ msgstr "TLS nutzen"
 msgid "You are already authenticated"
 msgstr "Sie sind bereits authentifiziert"
 
-#: src/templates/create-compound-modal.html:26 src/templates/login-full.html:77
-#: src/templates/login-full.html:108
+#: src/templates/create-compound-modal.html:26 src/templates/login-full.html:77 src/templates/login-full.html:108
 msgid "Continue"
 msgstr "Fortfahren"
 
@@ -1152,20 +1028,15 @@ msgstr "Fortfahren"
 msgid "Local"
 msgstr "Lokal"
 
-#: src/templates/admin.html:469 src/templates/show.html:138
-#: src/templates/show.html:525 src/templates/view-edit-toolbar.html:271
+#: src/templates/admin.html:469 src/templates/show.html:138 src/templates/show.html:525 src/templates/view-edit-toolbar.html:271
 msgid "Lock"
 msgstr "Sperren"
 
-#: src/templates/create-new-modal.html:95
-#: src/templates/create-new-modal.html:105 src/templates/sysconfig.html:366
-#: src/templates/team.html:102 src/templates/team.html:125
-#: src/templates/uploads.html:69
+#: src/templates/create-new-modal.html:95 src/templates/create-new-modal.html:105 src/templates/sysconfig.html:366 src/templates/team.html:102 src/templates/team.html:125 src/templates/uploads.html:69
 msgid "Actions"
 msgstr "Aktionen"
 
-#: src/Models/Notifications/UserCreated.php:39
-#: src/Models/Notifications/UserNeedValidation.php:41
+#: src/Models/Notifications/UserCreated.php:39 src/Models/Notifications/UserNeedValidation.php:41
 msgid "Hi. A new user registered an account on eLabFTW: %s (%s)."
 msgstr "Hallo. Ein neuer Benutzer hat ein Konto bei eLabFTW registriert: %s (%s)."
 
@@ -1221,8 +1092,7 @@ msgstr "Ankündigung auf der Login-Seite"
 msgid "The following text will be displayed only on the login page."
 msgstr "Der folgende Text wird nur auf der Login-Seite angezeigt."
 
-#: src/templates/upload-dropdown-menu.html:17
-#: src/templates/upload-dropdown-menu.html:32
+#: src/templates/upload-dropdown-menu.html:17 src/templates/upload-dropdown-menu.html:32
 msgid "Edit filename"
 msgstr "Dateinamen anpassen"
 
@@ -1238,11 +1108,7 @@ msgstr "Benutzer dürfen keine Tags erstellen."
 msgid "Use ISO datetime in the text editor instead of localized one"
 msgstr "ISO-Zeitformat im Texteditor anstelle des lokalen verwenden"
 
-#: src/templates/admin.html:471 src/templates/ownership-transfer-modal.html:16
-#: src/templates/ownership-transfer-modal.html:23
-#: src/templates/ownership-transfer-modal.html:59
-#: src/templates/ownership-transfer-modal.html:61
-#: src/templates/view-edit-toolbar.html:309
+#: src/templates/admin.html:471 src/templates/ownership-transfer-modal.html:16 src/templates/ownership-transfer-modal.html:23 src/templates/ownership-transfer-modal.html:59 src/templates/ownership-transfer-modal.html:61 src/templates/view-edit-toolbar.html:309
 msgid "Transfer ownership"
 msgstr "Eigentümerschaft übertragen"
 
@@ -1294,15 +1160,13 @@ msgstr "%d Geräten wird momentan die Authentifizierung verweigert."
 msgid "(default)"
 msgstr "(Voreinstellung)"
 
-#: web/app/controllers/ResetPasswordController.php:74
-#: web/app/controllers/ResetPasswordController.php:109
+#: web/app/controllers/ResetPasswordController.php:74 web/app/controllers/ResetPasswordController.php:109
 msgid "If the account exists, an email has been sent."
 msgstr "Sollte ein Benutzerkonto existieren, wurde eine E-Mail versendet."
 
-#: src/Auth/UserLoginValidator.php:66
-#: web/app/controllers/ResetPasswordController.php:82
+#: src/Auth/UserLoginValidator.php:66 web/app/controllers/ResetPasswordController.php:82
 msgid "Your account is not validated. An admin of your team needs to validate it!"
-msgstr "Ihr Benutzerkonto ist nicht validiert. Ein Administrator aus Ihrem Team muss es bestätigen!"
+msgstr "Ihr Benutzerkonto ist nicht validiert. Ein Administrator aus Ihrer Organisation muss es bestätigen!"
 
 #: web/app/controllers/ResetPasswordController.php:91
 msgid "Hi. Someone (probably you) requested a new password on eLabFTW.%s Please follow this link to reset your password: %s %sThis link is only valid for %s minutes."
@@ -1332,13 +1196,11 @@ msgstr "Datenbankeinträge exportieren"
 msgid "Custom TSA"
 msgstr "Benutzerdefinierter Zeitstempelprovider (TSA)"
 
-#: src/templates/favtags-panel.html:4 src/templates/ucp.html:148
-#: src/templates/ucp.html:164
+#: src/templates/favtags-panel.html:4 src/templates/ucp.html:148 src/templates/ucp.html:164
 msgid "Favorite tags"
 msgstr "Tag Favoriten"
 
-#: src/templates/filter-input-snippet.html:3
-#: src/templates/filter-input-snippet.html:5
+#: src/templates/filter-input-snippet.html:3 src/templates/filter-input-snippet.html:5
 msgid "Filter"
 msgstr "Filter"
 
@@ -1364,7 +1226,7 @@ msgstr "Neuer Kommentar veröffentlicht"
 
 #: src/Services/Transform.php:64
 msgid "New user added to your team"
-msgstr "Ein neuer Benutzer wurde Ihrem Team hinzugefügt"
+msgstr "Ein neuer Benutzer wurde Ihrer Organisation hinzugefügt"
 
 #: src/Models/Notifications/UserNeedValidation.php:38
 msgid "[ACTION REQUIRED]"
@@ -1422,8 +1284,7 @@ msgstr "Neuer Benutzer benötigt Freischaltung"
 msgid "Export experiments of user"
 msgstr "Experimente eines Benutzers exportieren"
 
-#: src/templates/head.html:195 src/templates/head.html:196
-#: src/templates/ucp.html:7
+#: src/templates/head.html:195 src/templates/head.html:196 src/templates/ucp.html:7
 msgid "Notifications"
 msgstr "Benachrichtigungen"
 
@@ -1437,7 +1298,7 @@ msgstr "Benachrichtigungseinstellungen"
 
 #: src/templates/login-full.html:18 src/templates/login-full.html:55
 msgid "Request access to a team"
-msgstr "Zugang zu einem Team anfordern"
+msgstr "Zugang zu einer Organisation anfordern"
 
 #: src/templates/login-full.html:50 src/templates/login-full.html:68
 msgid "Request access"
@@ -1447,8 +1308,7 @@ msgstr "Zugang anfordern"
 msgid "Your account has been created and will need to be validated by an admin."
 msgstr "Ihr Konto wurde erstellt und muss nun durch einen Administrator freigeschaltet werden."
 
-#: src/Services/AdvancedSearchQuery.php:71
-#: src/Services/AdvancedSearchQuery.php:73
+#: src/Services/AdvancedSearchQuery.php:71 src/Services/AdvancedSearchQuery.php:73
 msgid "Search query"
 msgstr "Suchanfrage"
 
@@ -1576,8 +1436,7 @@ msgstr "Links importieren"
 msgid "Number of timestamps this past month reached the limit!"
 msgstr "Die Anzahl der Zeitstempel im vergangenen Monat hat das Limit erreicht!"
 
-#: src/templates/admin.html:321 src/templates/admin.html:333
-#: src/templates/admin.html:334 src/templates/favtags-panel.html:14
+#: src/templates/admin.html:321 src/templates/admin.html:333 src/templates/admin.html:334 src/templates/favtags-panel.html:14
 msgid "Show tagged experiments"
 msgstr "Zeige getaggte Experimente"
 
@@ -1623,36 +1482,29 @@ msgstr "Fehler: Archivdatei konnte nicht korrekt gelesen werden! (Es fehlt %s)"
 
 #: src/Auth/UserLoginValidator.php:62
 msgid "Your account has expired. Contact your team Admin to extend its validity."
-msgstr "Ihr Benutzerkonto ist abgelaufen. Kontaktieren Sie einen Administrator Ihres Teams, um Ihr Benutzerkonto zu reaktivieren."
+msgstr "Ihr Benutzerkonto ist abgelaufen. Kontaktieren Sie einen Administrator Ihrer Organisation, um Ihr Benutzerkonto zu reaktivieren."
 
-#: src/templates/admin.html:240 src/templates/admin.html:271
-#: src/templates/export-menu.html:130 src/templates/show.html:517
+#: src/templates/admin.html:240 src/templates/admin.html:271 src/templates/export-menu.html:130 src/templates/show.html:517
 msgid "ELN Archive"
 msgstr "ELN-Archiv"
 
-#: src/templates/admin.html:241 src/templates/admin.html:272
-#: src/templates/export-menu.html:127 src/templates/show.html:518
+#: src/templates/admin.html:241 src/templates/admin.html:272 src/templates/export-menu.html:127 src/templates/show.html:518
 msgid "ZIP Archive"
 msgstr "ZIP-Archiv"
 
-#: src/templates/admin.html:242 src/templates/admin.html:273
-#: src/templates/export-menu.html:133 src/templates/show.html:519
+#: src/templates/admin.html:242 src/templates/admin.html:273 src/templates/export-menu.html:133 src/templates/show.html:519
 msgid "CSV File"
 msgstr "CSV-Datei"
 
-#: src/templates/admin.html:243 src/templates/admin.html:274
-#: src/templates/export-menu.html:124 src/templates/show.html:520
+#: src/templates/admin.html:243 src/templates/admin.html:274 src/templates/export-menu.html:124 src/templates/show.html:520
 msgid "PDF File"
 msgstr "PDF-Datei"
 
-#: src/templates/admin.html:244 src/templates/admin.html:275
-#: src/templates/show.html:521
+#: src/templates/admin.html:244 src/templates/admin.html:275 src/templates/show.html:521
 msgid "QR codes PDF"
 msgstr "QR-Code-PDF"
 
-#: src/templates/admin.html:245 src/templates/admin.html:276
-#: src/templates/export-menu.html:139 src/templates/profile.html:321
-#: src/templates/show.html:522
+#: src/templates/admin.html:245 src/templates/admin.html:276 src/templates/export-menu.html:139 src/templates/profile.html:321 src/templates/show.html:522
 msgid "JSON"
 msgstr "JSON"
 
@@ -1664,9 +1516,7 @@ msgstr "Berechtigungsgruppe"
 msgid "Valid until"
 msgstr "Gültig bis"
 
-#: src/templates/scheduler.html:36 src/templates/scheduler.html:39
-#: src/templates/show.html:386 src/templates/show.html:387
-#: src/templates/show.html:390
+#: src/templates/scheduler.html:36 src/templates/scheduler.html:39 src/templates/show.html:386 src/templates/show.html:387 src/templates/show.html:390
 msgid "Filter owner"
 msgstr "Besitzer filtern"
 
@@ -1708,7 +1558,7 @@ msgstr "Eingeloggt als %s in:"
 
 #: src/templates/head.html:235
 msgid "Switch team"
-msgstr "Team wechseln"
+msgstr "Organisation wechseln"
 
 #: src/templates/head.html:240
 msgid "My profile"
@@ -1816,9 +1666,7 @@ msgstr "bearbeitet"
 msgid "A step deadline is approaching."
 msgstr "Die Deadline für einen Schritt nähert sich."
 
-#: src/templates/head.html:217 src/templates/head.html:218
-#: src/templates/spreadsheet-editor.html:10 src/templates/sysconfig.html:349
-#: src/templates/team.html:84
+#: src/templates/head.html:217 src/templates/head.html:218 src/templates/spreadsheet-editor.html:10 src/templates/sysconfig.html:349 src/templates/team.html:84
 msgid "Documentation"
 msgstr "Dokumentation"
 
@@ -1834,8 +1682,7 @@ msgstr "Mit NMRium öffnen"
 msgid "Could not find tag. Please enter an existing tag."
 msgstr "Konnte Tag nicht finden. Bitte einen existierenden Tag eingeben."
 
-#: src/templates/changelog.html:12 src/templates/pdf.html:264
-#: src/templates/profile.html:319
+#: src/templates/changelog.html:12 src/templates/pdf.html:264 src/templates/profile.html:319
 msgid "Changelog"
 msgstr "Änderungsprotokoll"
 
@@ -1851,8 +1698,7 @@ msgstr "Neuer Wert"
 msgid "Latest stable version:"
 msgstr "Aktuelle stabile Version:"
 
-#: src/templates/admin.html:164 src/templates/sysconfig.html:829
-#: src/templates/sysconfig.html:1019 src/templates/ucp.html:486
+#: src/templates/admin.html:164 src/templates/sysconfig.html:829 src/templates/sysconfig.html:1019 src/templates/ucp.html:486
 msgid "Link to documentation"
 msgstr "Link zur Dokumentation"
 
@@ -1884,8 +1730,7 @@ msgstr "Auswahlkasten"
 msgid "Number"
 msgstr "Zahl"
 
-#: src/templates/create-compound-modal.html:15
-#: src/templates/field-builder-modal.html:73
+#: src/templates/create-compound-modal.html:15 src/templates/field-builder-modal.html:73
 msgid "required"
 msgstr "erforderlich"
 
@@ -1897,9 +1742,7 @@ msgstr "Beschreibung"
 msgid "Enter a description for this field"
 msgstr "Geben Sie eine Beschreibung für dieses Feld ein"
 
-#: src/templates/field-builder-modal.html:83
-#: src/templates/field-builder-modal.html:89
-#: src/templates/field-builder-modal.html:116
+#: src/templates/field-builder-modal.html:83 src/templates/field-builder-modal.html:89 src/templates/field-builder-modal.html:116
 msgid "Default value"
 msgstr "Standardwert"
 
@@ -1911,8 +1754,7 @@ msgstr "Geben Sie einen Standardwert ein"
 msgid "Choices"
 msgstr "Auswahlmöglichkeiten"
 
-#: src/templates/field-builder-modal.html:101
-#: src/templates/field-builder-modal.html:111
+#: src/templates/field-builder-modal.html:101 src/templates/field-builder-modal.html:111
 msgid "Add another choice"
 msgstr "Füge eine weitere Auswahlmöglichkeit hinzu"
 
@@ -1934,22 +1776,17 @@ msgstr "Basis"
 
 #: src/templates/admin.html:490 src/templates/permissions-edit-modal.html:78
 msgid "Selecting a team here will give access to all members of this team."
-msgstr "Die Auswahl eines Teams gewährt allen Usern dieses Teams Zugriff."
+msgstr "Die Auswahl einer Organisation gewährt allen Mitgliedern dieser Organisation Zugriff."
 
 #: src/templates/admin.html:507
 msgid "Teamgroup"
-msgstr "Team-Gruppe"
+msgstr "Projektteam"
 
 #: src/templates/permissions-edit-modal.html:130
 msgid "Allow read access for anonymous users"
 msgstr "Erlaube das Lesen durch anonyme Nutzer"
 
-#: src/templates/compounds-view-edit.html:10
-#: src/templates/edit-compound-modal.html:26
-#: src/templates/edit-compound-modal.html:64
-#: src/templates/edit-compound-modal.html:71 src/templates/mfa.html:40
-#: src/templates/permissions-edit-modal.html:135 src/templates/ucp.html:378
-#: src/templates/ucp.html:494
+#: src/templates/compounds-view-edit.html:10 src/templates/edit-compound-modal.html:26 src/templates/edit-compound-modal.html:64 src/templates/edit-compound-modal.html:71 src/templates/mfa.html:40 src/templates/permissions-edit-modal.html:135 src/templates/ucp.html:378 src/templates/ucp.html:494
 msgid "Copy to clipboard"
 msgstr "In Zwischenablage kopieren"
 
@@ -1989,8 +1826,7 @@ msgstr "Alle"
 msgid "Sysadmin"
 msgstr "Sysadmin"
 
-#: src/Exceptions/InvalidMfaCodeException.php:28
-#: web/app/controllers/UcpController.php:62
+#: src/Exceptions/InvalidMfaCodeException.php:28 web/app/controllers/UcpController.php:62
 msgid "Invalid authentication code."
 msgstr "Ungültiger Authentifizierungscode."
 
@@ -2006,10 +1842,9 @@ msgstr "Sie bearbeiten gerade die Metadaten zu diesem Eintrag."
 msgid "Default"
 msgstr "Standard"
 
-#: src/Models/Notifications/UserCreated.php:44
-#: src/Models/Notifications/UserNeedValidation.php:38
+#: src/Models/Notifications/UserCreated.php:44 src/Models/Notifications/UserNeedValidation.php:38
 msgid "New user added to team: %s"
-msgstr "Neuer Benutzer zum Team hinzugefügt: %s"
+msgstr "Neuer Benutzer zur Organisation hinzugefügt: %s"
 
 #: web/admin.php:100 web/sysconfig.php:69
 msgid "No users found. Try another search."
@@ -2025,7 +1860,7 @@ msgstr "Verwendung einer Experimentvorlage erzwingen"
 
 #: src/templates/admin.html:168
 msgid "Add a group"
-msgstr "Eine Gruppe hinzufügen"
+msgstr "Projektteam hinzufügen"
 
 #: src/templates/admin.html:205
 msgid "User name"
@@ -2065,7 +1900,7 @@ msgstr "Liste der Benutzer"
 
 #: src/templates/edit-user-modal.html:70
 msgid "Manage teams for user"
-msgstr "Verwalten der Teams für Benutzer"
+msgstr "Verwalten der Organisationen für Benutzer"
 
 #: src/Elabftw/i18n4Js.php:123
 msgid "Is Owner"
@@ -2075,8 +1910,7 @@ msgstr "Ist Eigentümer"
 msgid "Last login"
 msgstr "Letzte Anmeldung"
 
-#: src/templates/edit-user-modal.html:26 src/templates/editusers.html:128
-#: src/templates/editusers.html:138
+#: src/templates/edit-user-modal.html:26 src/templates/editusers.html:128 src/templates/editusers.html:138
 msgid "Internal ID"
 msgstr "Interne ID"
 
@@ -2116,8 +1950,7 @@ msgstr "Gruppe hinzufügen"
 msgid "New group name"
 msgstr "Neuer Gruppenname"
 
-#: src/templates/field-builder-modal.html:127
-#: src/templates/field-builder-modal.html:128
+#: src/templates/field-builder-modal.html:127 src/templates/field-builder-modal.html:128
 msgid "Blank value on duplicate"
 msgstr "Leerer Wert bei Duplikat"
 
@@ -2149,9 +1982,7 @@ msgstr "Dieser Server ist so konfiguriert, dass er maximal %d Revisionen pro Ein
 msgid "Show full syntax"
 msgstr "Vollständige Syntax anzeigen"
 
-#: src/templates/interface-buttons.html:9
-#: src/templates/scheduler-event-view-modal.html:17
-#: src/templates/scheduler-event-view-modal.html:43
+#: src/templates/interface-buttons.html:9 src/templates/scheduler-event-view-modal.html:17 src/templates/scheduler-event-view-modal.html:43
 msgid "View"
 msgstr "Siehe"
 
@@ -2185,11 +2016,11 @@ msgstr "Suche in Experimenten"
 
 #: src/templates/sysconfig.html:14 src/templates/sysconfig.html:19
 msgid "Create team"
-msgstr "Team erstellen"
+msgstr "Organisation erstellen"
 
 #: src/templates/sysconfig.html:22
 msgid "Enter team name"
-msgstr "Teamname eingeben"
+msgstr "Organisationsname eingeben"
 
 #: src/templates/sysconfig.html:48
 msgid "Communication"
@@ -2257,15 +2088,15 @@ msgstr "Version der MySQL-Datenbankstruktur"
 
 #: src/templates/sysconfig.html:346
 msgid "Teams list"
-msgstr "Liste der Teams"
+msgstr "Liste der Organisationen"
 
 #: src/templates/sysconfig.html:349
 msgid "This page allows you to edit the teams present on this instance."
-msgstr "Auf dieser Seite können Sie die in dieser Instanz vorhandenen Teams bearbeiten."
+msgstr "Auf dieser Seite können Sie die in dieser Instanz vorhandenen Organisationen bearbeiten."
 
 #: src/templates/sysconfig.html:352
 msgid "Create a team"
-msgstr "Ein Team erstellen"
+msgstr "Eine Organisation erstellen"
 
 #: src/templates/sysconfig.html:363
 msgid "Organisation ID"
@@ -2295,8 +2126,7 @@ msgstr "SMTP-Benutzername"
 msgid "Sender address"
 msgstr "Adresse des Absenders"
 
-#: src/templates/sysconfig.html:533 src/templates/sysconfig.html:707
-#: src/templates/sysconfig.html:740
+#: src/templates/sysconfig.html:533 src/templates/sysconfig.html:707 src/templates/sysconfig.html:740
 msgid "Verify TLS certificate"
 msgstr "TLS-Zertifikat überprüfen"
 
@@ -2382,7 +2212,7 @@ msgstr "Basis-URL"
 
 #: src/templates/sysconfig.html:895
 msgid "Teams settings"
-msgstr "Einstellungen der Teams"
+msgstr "Einstellungen der Organisationen"
 
 #: src/templates/sysconfig.html:898
 msgid "Fallback to internal id if existing user cannot be matched with email"
@@ -2394,38 +2224,33 @@ msgstr "Wenn der Benutzer mit einer internen ID übereinstimmt, soll die vom IDP
 
 #: src/templates/sysconfig.html:900
 msgid "Synchronize the local teams with the teams sent by IDP"
-msgstr "Synchronisierung der lokalen Teams mit den vom IDP übermittelten Teams"
+msgstr "Synchronisierung der lokalen Organisationen mit den vom IDP übermittelten Organisationen"
 
 #: src/templates/sysconfig.html:901
 msgid "Create team sent by IDP if it doesn't exist already"
-msgstr "Von IDP gesendetes Team erstellen, sofern es nicht bereits existiert"
+msgstr "Von IDP gesendete Organisation erstellen, sofern sie nicht bereits existiert"
 
-#: src/templates/sysconfig.html:904 src/templates/sysconfig.html:1102
-#: src/templates/sysconfig.html:1186
+#: src/templates/sysconfig.html:904 src/templates/sysconfig.html:1102 src/templates/sysconfig.html:1186
 msgid "If no team attribute is found, to which team user is assigned?"
-msgstr "Sollte kein Team-Attribut gefunden werden, welchem Team wird der Benutzer zugeordnet?"
+msgstr "Sollte kein Organisations-Attribut gefunden werden, welcher Organisation wird der Benutzer zugeordnet?"
 
-#: src/templates/sysconfig.html:909 src/templates/sysconfig.html:1107
-#: src/templates/sysconfig.html:1191
+#: src/templates/sysconfig.html:909 src/templates/sysconfig.html:1107 src/templates/sysconfig.html:1191
 msgid "Throw error"
 msgstr "Fehler auslösen"
 
 #: src/templates/sysconfig.html:910 src/templates/sysconfig.html:1108
 msgid "Let user select a team"
-msgstr "Benutzer ein Team auswählen lassen"
+msgstr "Benutzer eine Organisation auswählen lassen"
 
-#: src/templates/sysconfig.html:916 src/templates/sysconfig.html:1114
-#: src/templates/sysconfig.html:1197
+#: src/templates/sysconfig.html:916 src/templates/sysconfig.html:1114 src/templates/sysconfig.html:1197
 msgid "If the user doesn't exist yet, what to do?"
 msgstr "Was ist zu tun, wenn es den Benutzer noch nicht gibt?"
 
-#: src/templates/sysconfig.html:918 src/templates/sysconfig.html:1116
-#: src/templates/sysconfig.html:1199
+#: src/templates/sysconfig.html:918 src/templates/sysconfig.html:1116 src/templates/sysconfig.html:1199
 msgid "Create the user on the fly"
 msgstr "Benutzer on-the-fly erstellen"
 
-#: src/templates/sysconfig.html:919 src/templates/sysconfig.html:1117
-#: src/templates/sysconfig.html:1200
+#: src/templates/sysconfig.html:919 src/templates/sysconfig.html:1117 src/templates/sysconfig.html:1200
 msgid "Throw error, allowing a sysadmin to create the user"
 msgstr "Fehler auslösen, damit ein Systemadministrator den Benutzer erstellen kann"
 
@@ -2451,11 +2276,11 @@ msgstr "Sie können nach mehreren Attributen suchen, indem Sie diese mit einem K
 
 #: src/templates/sysconfig.html:1093
 msgid "What attribute to look for the team name"
-msgstr "Welches Attribut ist für den Teamnamen zu suchen"
+msgstr "Welches Attribut ist für den Organisationsnamen zu suchen"
 
 #: src/templates/sysconfig.html:1098 src/templates/sysconfig.html:1205
 msgid "Create team sent by server if it doesn't exist already"
-msgstr "Vom Server gesendetes Team erstellen, sofern es nicht bereits existiert"
+msgstr "Vom Server gesendete Organisation erstellen, sofern sie nicht bereits existiert"
 
 #: src/templates/sysconfig.html:1123
 msgid "What attribute to look for the email"
@@ -2481,24 +2306,21 @@ msgstr "Hiermit kann festgestellt werden, ob der Benutzer von einem Upstream-Ser
 msgid "Send an email to users"
 msgstr "Senden Sie eine E-Mail an die Benutzer"
 
-#: src/templates/scheduler-event-delete-modal.html:8
-#: src/templates/sysconfig.html:462 src/templates/team.html:55
+#: src/templates/scheduler-event-delete-modal.html:8 src/templates/sysconfig.html:462 src/templates/team.html:55
 msgid "Send to"
 msgstr "Senden an"
 
-#: src/templates/scheduler-event-delete-modal.html:11
-#: src/templates/team.html:57
+#: src/templates/scheduler-event-delete-modal.html:11 src/templates/team.html:57
 msgid "Members of team %s"
-msgstr "Mitglieder des Teams %s"
+msgstr "Mitglieder der Organisation %s"
 
-#: src/templates/scheduler-event-delete-modal.html:37
-#: src/templates/team.html:61
+#: src/templates/scheduler-event-delete-modal.html:37 src/templates/team.html:61
 msgid "Members of teamgroup %s"
-msgstr "Mitglieder der Team-Gruppe %s"
+msgstr "Mitglieder des Projektteams %s"
 
 #: src/templates/todolist-panel.html:19 src/templates/todolist-panel.html:20
 msgid "Show steps for team"
-msgstr "Schritte für das Team anzeigen"
+msgstr "Schritte für die Organisation anzeigen"
 
 #: src/templates/ts-config.html:3
 msgid "Select timestamping authority (TSA)"
@@ -2528,8 +2350,7 @@ msgstr "Einträge pro Seite"
 msgid "Display mode"
 msgstr "Anzeigemodus"
 
-#: src/templates/profile.html:118 src/templates/profile.html:119
-#: src/templates/ucp.html:81
+#: src/templates/profile.html:118 src/templates/profile.html:119 src/templates/ucp.html:81
 msgid "Order by"
 msgstr "Sortieren nach"
 
@@ -2623,8 +2444,7 @@ msgstr "Bestätige Nutzer"
 msgid "Time"
 msgstr "Zeit"
 
-#: src/templates/field-builder-modal.html:181
-#: src/templates/field-builder-modal.html:193
+#: src/templates/field-builder-modal.html:181 src/templates/field-builder-modal.html:193
 msgid "Load"
 msgstr "Laden"
 
@@ -2632,8 +2452,7 @@ msgstr "Laden"
 msgid "Load from an experiment template"
 msgstr "Von einer Experimentvorlage laden"
 
-#: src/templates/field-builder-modal.html:197
-#: src/templates/field-builder-modal.html:198
+#: src/templates/field-builder-modal.html:197 src/templates/field-builder-modal.html:198
 msgid "Metadata preview"
 msgstr "Metadaten-Vorschau"
 
@@ -2641,8 +2460,7 @@ msgstr "Metadaten-Vorschau"
 msgid "Apply"
 msgstr "Übernehmen"
 
-#: src/templates/head.html:58 src/templates/head.html:73
-#: src/templates/head.html:74
+#: src/templates/head.html:58 src/templates/head.html:73 src/templates/head.html:74
 msgid "Go to dashboard"
 msgstr "Zum Dashboard gehen"
 
@@ -2714,8 +2532,7 @@ msgstr "Welche Seite soll zuerst geladen werden"
 msgid "Disable all shortcuts"
 msgstr "Alle Shortcuts deaktivieren"
 
-#: src/templates/upload-dropdown-menu.html:19
-#: src/templates/upload-dropdown-menu.html:34
+#: src/templates/upload-dropdown-menu.html:19 src/templates/upload-dropdown-menu.html:34
 msgid "Archive/Unarchive"
 msgstr "Archivieren/Entarchivieren"
 
@@ -2767,25 +2584,19 @@ msgstr "Sich überschneidende Zeitfenster sind nicht gestattet."
 msgid "Message:"
 msgstr "Nachricht:"
 
-#: src/templates/booking-params-modal.html:6
-#: src/templates/booking-params-modal.html:11
-#: src/templates/view-edit-toolbar.html:206
-#: src/templates/view-edit-toolbar.html:299
+#: src/templates/booking-params-modal.html:6 src/templates/booking-params-modal.html:11 src/templates/view-edit-toolbar.html:206 src/templates/view-edit-toolbar.html:299
 msgid "Modify booking parameters"
 msgstr "Buchungsparameter ändern"
 
-#: src/templates/booking-params-modal.html:17
-#: src/templates/booking-params-modal.html:18 src/templates/show.html:573
+#: src/templates/booking-params-modal.html:17 src/templates/booking-params-modal.html:18 src/templates/show.html:573
 msgid "Allow booking this resource"
 msgstr "Das Buchen dieser Ressource erlauben"
 
-#: src/templates/booking-params-modal.html:26
-#: src/templates/booking-params-modal.html:27
+#: src/templates/booking-params-modal.html:26 src/templates/booking-params-modal.html:27
 msgid "Allow overlapping slots"
 msgstr "Sich überschneidende Zeitfenster erlauben"
 
-#: src/templates/booking-params-modal.html:46
-#: src/templates/booking-params-modal.html:47
+#: src/templates/booking-params-modal.html:46 src/templates/booking-params-modal.html:47
 msgid "Allow cancelling a booking slot"
 msgstr "Stornieren eines Zeitfensters erlauben"
 
@@ -2793,8 +2604,7 @@ msgstr "Stornieren eines Zeitfensters erlauben"
 msgid "Minimum time before a slot can be cancelled (in minutes)"
 msgstr "Minimale Zeit, bevor ein Zeitfenster storniert werden kann (in Minuten)"
 
-#: src/templates/edit.html:59 src/templates/edit.html:69
-#: src/templates/view.html:129
+#: src/templates/edit.html:59 src/templates/edit.html:69 src/templates/view.html:129
 msgid "Main text"
 msgstr "Haupttext"
 
@@ -2802,13 +2612,11 @@ msgstr "Haupttext"
 msgid "Date and time"
 msgstr "Datum und Uhrzeit"
 
-#: src/templates/field-builder-modal.html:135
-#: src/templates/field-builder-modal.html:136
+#: src/templates/field-builder-modal.html:135 src/templates/field-builder-modal.html:136
 msgid "Required"
 msgstr "Erforderlich"
 
-#: src/templates/permissions-edit-modal.html:31
-#: src/templates/view-permissions.html:16
+#: src/templates/permissions-edit-modal.html:31 src/templates/view-permissions.html:16
 msgid "Select who can book this entry"
 msgstr "Wählen Sie, wer diesen Eintrag buchen kann"
 
@@ -2820,8 +2628,7 @@ msgstr "Zeitfenster stornieren"
 msgid "Add a custom message"
 msgstr "Füge eine selbsterstellte Nachricht hinzu"
 
-#: src/templates/permissions-edit-modal.html:30
-#: src/templates/view-permissions.html:15
+#: src/templates/permissions-edit-modal.html:30 src/templates/view-permissions.html:15
 msgid "Can book"
 msgstr "Kann buchen"
 
@@ -2837,23 +2644,19 @@ msgstr "Verfügbare Einheiten"
 msgid "You have unsaved changes"
 msgstr "Sie haben ungespeicherte Änderungen"
 
-#: src/templates/permissions-edit-modal.html:22 src/templates/show.html:117
-#: src/templates/view-permissions.html:6
+#: src/templates/permissions-edit-modal.html:22 src/templates/show.html:117 src/templates/view-permissions.html:6
 msgid "Visibility"
 msgstr "Sichtbarkeit"
 
-#: src/templates/permissions-edit-modal.html:23
-#: src/templates/view-permissions.html:7
+#: src/templates/permissions-edit-modal.html:23 src/templates/view-permissions.html:7
 msgid "Select who can see this entry"
 msgstr "Wählen Sie, wer diesen Eintrag sehen darf"
 
-#: src/templates/permissions-edit-modal.html:26
-#: src/templates/view-permissions.html:11
+#: src/templates/permissions-edit-modal.html:26 src/templates/view-permissions.html:11
 msgid "Can write"
 msgstr "Darf schreiben"
 
-#: src/templates/permissions-edit-modal.html:27
-#: src/templates/view-permissions.html:12
+#: src/templates/permissions-edit-modal.html:27 src/templates/view-permissions.html:12
 msgid "Select who can edit this entry"
 msgstr "Wählen Sie, wer diesen Eintrag bearbeiten darf"
 
@@ -2885,12 +2688,7 @@ msgstr "2FA deaktivieren"
 msgid "Read-only"
 msgstr "Schreibgeschützt"
 
-#: src/templates/create-new-modal.html:70
-#: src/templates/create-new-modal.html:71
-#: src/templates/create-new-modal.html:78
-#: src/templates/create-new-modal.html:79 src/templates/links.html:71
-#: src/templates/show.html:278 src/templates/show.html:279
-#: src/templates/show.html:282
+#: src/templates/create-new-modal.html:70 src/templates/create-new-modal.html:71 src/templates/create-new-modal.html:78 src/templates/create-new-modal.html:79 src/templates/links.html:71 src/templates/show.html:278 src/templates/show.html:279 src/templates/show.html:282
 msgid "Filter category"
 msgstr "Kategorie filtern"
 
@@ -2942,9 +2740,7 @@ msgstr "Zuletzt geänderte Experimente"
 msgid "Last modified resources"
 msgstr "Zuletzt geänderte Ressourcen"
 
-#: src/templates/idp-certs-modal.html:18
-#: src/templates/idp-endpoints-modal.html:17 src/templates/sysconfig.html:361
-#: src/templates/upload-more-info.html:4
+#: src/templates/idp-certs-modal.html:18 src/templates/idp-endpoints-modal.html:17 src/templates/sysconfig.html:361 src/templates/upload-more-info.html:4
 msgid "ID"
 msgstr "ID"
 
@@ -2956,9 +2752,7 @@ msgstr "Selbstgewählte ID"
 msgid "Get next"
 msgstr "Nächste abrufen"
 
-#: src/templates/editusers.html:107
-#: src/templates/ownership-transfer-modal.html:53
-#: src/templates/view-edit-toolbar.html:25
+#: src/templates/editusers.html:107 src/templates/ownership-transfer-modal.html:53 src/templates/view-edit-toolbar.html:25
 msgid "Search user"
 msgstr "Benutzer suchen"
 
@@ -2970,15 +2764,7 @@ msgstr "Feld"
 msgid "value"
 msgstr "Wert"
 
-#: src/templates/search-help-modal.html:21
-#: src/templates/search-help-modal.html:22
-#: src/templates/search-help-modal.html:25
-#: src/templates/search-help-modal.html:26
-#: src/templates/search-help-modal.html:32
-#: src/templates/search-help-modal.html:34
-#: src/templates/search-help-modal.html:36
-#: src/templates/search-help-modal.html:38
-#: src/templates/search-help-modal.html:39
+#: src/templates/search-help-modal.html:21 src/templates/search-help-modal.html:22 src/templates/search-help-modal.html:25 src/templates/search-help-modal.html:26 src/templates/search-help-modal.html:32 src/templates/search-help-modal.html:34 src/templates/search-help-modal.html:36 src/templates/search-help-modal.html:38 src/templates/search-help-modal.html:39
 msgid "simple or quoted term"
 msgstr "einfache Zeichenkette oder mit Anführungszeichen"
 
@@ -2986,8 +2772,7 @@ msgstr "einfache Zeichenkette oder mit Anführungszeichen"
 msgid "see date format"
 msgstr "Siehe Datumsformat"
 
-#: src/templates/search-help-modal.html:33
-#: src/templates/search-help-modal.html:37
+#: src/templates/search-help-modal.html:33 src/templates/search-help-modal.html:37
 msgid "yes or no"
 msgstr "ja oder nein"
 
@@ -3009,7 +2794,7 @@ msgstr "Niedrigste selbstgewählte ID"
 
 #: src/templates/sysconfig.html:172
 msgid "Allow Admins to add existing users to their team"
-msgstr "Admins erlauben bestehende Benutzer zu ihrem Team hinzuzufügen"
+msgstr "Admins erlauben bestehende Benutzer zu ihrer Organisation hinzuzufügen"
 
 #: src/Elabftw/i18n4Js.php:202
 msgid "Sort by column"
@@ -3033,7 +2818,7 @@ msgstr "Informationen zum Gültigkeitsdatum des Kontos"
 
 #: src/Services/ExpirationNotifier.php:82
 msgid "One or several user accounts in your team will expire soon. Their account will become inaccessible (archived). All their data will still be visible to others."
-msgstr "Die Gültigkeit eines oder mehrerer Benutzerkonten in Ihrem Team läuft bald ab. Entsprechende Konten werden unzugänglich (archiviert). Alle Daten dieser Konten sind weiterhin für andere sichtbar."
+msgstr "Die Gültigkeit eines oder mehrerer Benutzerkonten in Ihrer Organisation läuft bald ab. Entsprechende Konten werden unzugänglich (archiviert). Alle Daten dieser Konten sind weiterhin für andere sichtbar."
 
 #: src/Services/Transform.php:115
 msgid "A new eLabFTW version has been installed since your last visit.%sRead the release notes by clicking this message."
@@ -3049,7 +2834,7 @@ msgstr "Ein Sysadmin-Konto kann nicht archiviert werden."
 
 #: src/templates/admin.html:316
 msgid "Tags of the team"
-msgstr "Tags des Teams"
+msgstr "Tags der Organisation"
 
 #: src/templates/editusers.html:121
 msgid "Remote directory users list"
@@ -3071,17 +2856,11 @@ msgstr "Hauptmenü"
 msgid "Toggle navigation"
 msgstr "Navigation umschalten"
 
-#: src/templates/change-pass.html:25 src/templates/edit-user-modal.html:99
-#: src/templates/login-full.html:124 src/templates/register.html:58
-#: src/templates/sysconfig.html:315 src/templates/sysconfig.html:516
-#: src/templates/sysconfig.html:1069 src/templates/ts-config.html:34
-#: src/templates/ucp.html:30 src/templates/ucp.html:328
-#: src/templates/ucp.html:466 src/templates/view-edit-toolbar.html:114
+#: src/templates/change-pass.html:25 src/templates/edit-user-modal.html:99 src/templates/login-full.html:124 src/templates/register.html:58 src/templates/sysconfig.html:315 src/templates/sysconfig.html:516 src/templates/sysconfig.html:1069 src/templates/ts-config.html:34 src/templates/ucp.html:30 src/templates/ucp.html:328 src/templates/ucp.html:466 src/templates/view-edit-toolbar.html:114
 msgid "Show password"
 msgstr "Passwort anzeigen"
 
-#: src/templates/profile.html:310 src/templates/team.html:83
-#: src/templates/uploads.html:101
+#: src/templates/profile.html:310 src/templates/team.html:83 src/templates/uploads.html:101
 msgid "Download"
 msgstr "Herunterladen"
 
@@ -3093,10 +2872,7 @@ msgstr "Erlaubte E-Mail-Domänen anzeigen"
 msgid "Select"
 msgstr "Auswählen"
 
-#: src/templates/create-new-modal.html:55
-#: src/templates/create-new-modal.html:57
-#: src/templates/permissions-edit-modal.html:68
-#: src/templates/scope-button.html:14 src/templates/scope-button.html:16
+#: src/templates/create-new-modal.html:55 src/templates/create-new-modal.html:57 src/templates/permissions-edit-modal.html:68 src/templates/scope-button.html:14 src/templates/scope-button.html:16
 msgid "Scope"
 msgstr "Filterbereich"
 
@@ -3160,8 +2936,7 @@ msgstr "Audit-Protokolle mit PHP-Fehlerprotokoll ausgeben"
 msgid "This table lists the most recent events recorded in the application and worth keeping a trace of."
 msgstr "In dieser Tabelle sind die aktuellsten Ereignisse aufgelistet, die in der Anwendung aufgezeichnet wurden und über die es sich lohnt, eine Übersicht zu führen."
 
-#: src/templates/profile.html:300 src/templates/sysconfig.html:959
-#: src/templates/sysconfig.html:1221
+#: src/templates/profile.html:300 src/templates/sysconfig.html:959 src/templates/sysconfig.html:1221
 msgid "Refresh"
 msgstr "Aktualisieren"
 
@@ -3209,13 +2984,11 @@ msgstr "Dateigröße"
 msgid "Permissions for the template"
 msgstr "Berechtigungen für die Vorlage"
 
-#: src/templates/view-edit-toolbar.html:43
-#: src/templates/view-edit-toolbar.html:66
+#: src/templates/view-edit-toolbar.html:43 src/templates/view-edit-toolbar.html:66
 msgid "Timestamp Entry"
 msgstr "Zeitstempel-Eintrag"
 
-#: src/templates/view-edit-toolbar.html:49
-#: src/templates/view-edit-toolbar.html:73
+#: src/templates/view-edit-toolbar.html:49 src/templates/view-edit-toolbar.html:73
 msgid "Timestamping an entry will create an irrefutable proof that the data was present at this point in time. You can timestamp an entry as many times as necessary: an immutable timestamp archive will be created each time, and stored as attachment."
 msgstr "Durch das Zeitstempeln eines Eintrags wird ein unwiderlegbarer Beweis dafür geschaffen, dass die Daten zu diesem Zeitpunkt vorhanden waren. Sie können einen Eintrag so oft wie nötig mit einem Zeitstempel versehen: Es wird jedes Mal ein unveränderliches Zeitstempelarchiv erstellt und als Anhang gespeichert."
 
@@ -3237,7 +3010,7 @@ msgstr "Eine Ressource kann nicht mit sich selbst verknüpft werden. Bitte wähl
 
 #: src/Enums/BasePermissions.php:32
 msgid "Only members of the team"
-msgstr "Nur Teammitglieder"
+msgstr "Nur Mitglieder der Organisation"
 
 #: src/Enums/PasswordComplexity.php:30
 msgid "Minimum password length"
@@ -3263,8 +3036,7 @@ msgstr "Das neue Passwort darf nicht mit dem aktuellen übereinstimmen."
 msgid "Password does not match requirement: %s"
 msgstr "Das Passwort erfüllt nicht die Voraussetzung: %s"
 
-#: src/templates/change-pass.html:23 src/templates/edit-user-modal.html:97
-#: src/templates/register.html:39 src/templates/ucp.html:345
+#: src/templates/change-pass.html:23 src/templates/edit-user-modal.html:97 src/templates/register.html:39 src/templates/ucp.html:345
 msgid "Minimum password length: %d."
 msgstr "Das Passwort muss mindestens %d Zeichen lang sein."
 
@@ -3356,8 +3128,7 @@ msgstr "Teilweise erhalten"
 msgid "Received"
 msgstr "Erhalten"
 
-#: src/Make/MakeCompoundsReport.php:51 src/Make/MakeInventoryReport.php:57
-#: src/Make/MakeProcurementRequestsCsv.php:31
+#: src/Make/MakeCompoundsReport.php:51 src/Make/MakeInventoryReport.php:57 src/Make/MakeProcurementRequestsCsv.php:31
 msgid "Nothing to export!"
 msgstr "Nichts zu exportieren!"
 
@@ -3389,8 +3160,7 @@ msgstr "Signaturarchiv von %s (%s)"
 msgid "New comment on your entry."
 msgstr "Neuer Kommentar zu Ihrem Eintrag."
 
-#: src/templates/booking-params-modal.html:34
-#: src/templates/booking-params-modal.html:35
+#: src/templates/booking-params-modal.html:34 src/templates/booking-params-modal.html:35
 msgid "Allow users booking in past"
 msgstr "Benutzern erlauben, in der Vergangenheit zu buchen"
 
@@ -3434,14 +3204,11 @@ msgstr "Senden Sie eine andere E-Mail für (Sys-)Administratoren."
 msgid "This email will be sent to new (sys)admins."
 msgstr "Diese E-Mail wird an neue (Sys-)Administratoren gesendet."
 
-#: src/templates/procurement-params-modal.html:6
-#: src/templates/view-edit-toolbar.html:234
-#: src/templates/view-edit-toolbar.html:302
+#: src/templates/procurement-params-modal.html:6 src/templates/view-edit-toolbar.html:234 src/templates/view-edit-toolbar.html:302
 msgid "Modify procurement parameters"
 msgstr "Beschaffungsparameter ändern"
 
-#: src/templates/procurement-params-modal.html:14
-#: src/templates/procurement-params-modal.html:15
+#: src/templates/procurement-params-modal.html:14 src/templates/procurement-params-modal.html:15
 msgid "Allow procurement of this resource"
 msgstr "Beschaffung dieser Ressource zulassen"
 
@@ -3449,32 +3216,27 @@ msgstr "Beschaffung dieser Ressource zulassen"
 msgid "Packaging quantity"
 msgstr "Verpackungsmenge"
 
-#: src/templates/booking-params-modal.html:80
-#: src/templates/procurement-params-modal.html:27
+#: src/templates/booking-params-modal.html:80 src/templates/procurement-params-modal.html:27
 msgid "Price without taxes"
 msgstr "Preis exkl. Steuern"
 
-#: src/templates/booking-params-modal.html:85
-#: src/templates/procurement-params-modal.html:32
+#: src/templates/booking-params-modal.html:85 src/templates/procurement-params-modal.html:32
 msgid "Price with taxes"
 msgstr "Preis inkl. Steuern"
 
-#: src/templates/booking-params-modal.html:90
-#: src/templates/procurement-params-modal.html:37
+#: src/templates/booking-params-modal.html:90 src/templates/procurement-params-modal.html:37
 msgid "Currency"
 msgstr "Währung"
 
-#: src/templates/admin.html:472 src/templates/show.html:528
-#: src/templates/view-edit-toolbar.html:337
+#: src/templates/admin.html:472 src/templates/show.html:528 src/templates/view-edit-toolbar.html:337
 msgid "Archive"
 msgstr "Archivieren"
 
 #: src/templates/sysconfig.html:169
 msgid "This allows users without an account to login into a team and see the experiments with public visibility. It also enables users to share specific entries with a special link."
-msgstr "Damit können sich auch Benutzer ohne Konto in ein Team einloggen und die Experimente öffentlich sehen. Außerdem können Benutzer bestimmte Einträge über einen speziellen Link teilen."
+msgstr "Damit können sich auch Benutzer ohne Konto in eine Organisation einloggen und die Experimente öffentlich sehen. Außerdem können Benutzer bestimmte Einträge über einen speziellen Link teilen."
 
-#: src/templates/team.html:7 src/templates/team.html:78
-#: src/templates/team.html:90
+#: src/templates/team.html:7 src/templates/team.html:78 src/templates/team.html:90
 msgid "Procurement requests"
 msgstr "Beschaffungsanfragen"
 
@@ -3502,8 +3264,7 @@ msgstr "Liefermenge"
 msgid "Quote"
 msgstr "Zitat"
 
-#: src/templates/select-state.html:13 src/templates/show.html:132
-#: src/templates/team.html:101 src/templates/team.html:123
+#: src/templates/select-state.html:13 src/templates/show.html:132 src/templates/team.html:101 src/templates/team.html:123
 msgid "State"
 msgstr "Status"
 
@@ -3519,18 +3280,15 @@ msgstr "Bestellung stornieren"
 msgid "No procurement requests have been made yet."
 msgstr "Es liegen noch keine Beschaffungsanfragen vor."
 
-#: src/templates/ts-config.html:5 src/templates/ts-config.html:8
-#: src/templates/ts-config.html:9 src/templates/ts-config.html:10
+#: src/templates/ts-config.html:5 src/templates/ts-config.html:8 src/templates/ts-config.html:9 src/templates/ts-config.html:10
 msgid "(free, no account required)"
 msgstr "(kostenlos, kein Konto erforderlich)"
 
-#: src/templates/ts-config.html:6 src/templates/ts-config.html:7
-#: src/templates/ts-config.html:11 src/templates/ts-config.html:12
+#: src/templates/ts-config.html:6 src/templates/ts-config.html:7 src/templates/ts-config.html:11 src/templates/ts-config.html:12
 msgid "(requires account)"
 msgstr "(erfordert Konto)"
 
-#: src/templates/ucp.html:18 src/templates/ucp.html:23
-#: src/templates/ucp.html:36 src/templates/ucp.html:453
+#: src/templates/ucp.html:18 src/templates/ucp.html:23 src/templates/ucp.html:36 src/templates/ucp.html:453
 msgid "Regenerate signature keys"
 msgstr "Signaturschlüssel neu generieren"
 
@@ -3586,9 +3344,7 @@ msgstr "Ihrem Konto ist bereits ein Schlüsselpaar zugeordnet."
 msgid "Here is your public key. You can share it with the world:"
 msgstr "Hier ist Ihr öffentlicher Schlüssel. Sie können ihn mit der Welt teilen:"
 
-#: src/templates/view-edit-toolbar.html:6
-#: src/templates/view-edit-toolbar.html:283
-#: src/templates/view-edit-toolbar.html:284
+#: src/templates/view-edit-toolbar.html:6 src/templates/view-edit-toolbar.html:283 src/templates/view-edit-toolbar.html:284
 msgid "Request action"
 msgstr "Aktion anfordern"
 
@@ -3600,8 +3356,7 @@ msgstr "Aktion auswählen"
 msgid "Select collaborator"
 msgstr "Mitarbeiter auswählen"
 
-#: src/templates/view-edit-toolbar.html:90
-#: src/templates/view-edit-toolbar.html:215
+#: src/templates/view-edit-toolbar.html:90 src/templates/view-edit-toolbar.html:215
 msgid "Add signature"
 msgstr "Signatur hinzufügen"
 
@@ -3621,8 +3376,7 @@ msgstr "Wählen Sie eine Bedeutung für diese Signatur"
 msgid "Enter your passphrase to unlock your secret key:"
 msgstr "Geben Sie Ihre Passphrase ein, um Ihren geheimen Schlüssel freizuschalten:"
 
-#: src/templates/view-edit-toolbar.html:96
-#: src/templates/view-edit-toolbar.html:122
+#: src/templates/view-edit-toolbar.html:96 src/templates/view-edit-toolbar.html:122
 msgid "Add your signature"
 msgstr "Fügen Sie Ihre Signatur hinzu"
 
@@ -3638,8 +3392,7 @@ msgstr "Beschaffungsanfrage anlegen"
 msgid "Enter a quantity to purchase"
 msgstr "Geben Sie eine zu kaufende Menge ein"
 
-#: src/templates/view-edit-toolbar.html:152
-#: src/templates/view-edit-toolbar.html:234
+#: src/templates/view-edit-toolbar.html:152 src/templates/view-edit-toolbar.html:234
 msgid "Place order"
 msgstr "Bestellung aufgeben"
 
@@ -3685,7 +3438,7 @@ msgstr "Aktiviere Willkommensbanner"
 
 #: src/templates/admin.html:136
 msgid "Display a message to users that recently joined the team."
-msgstr "Anzeigen einer Nachricht für Benutzer, die kürzlich dem Team beigetreten sind."
+msgstr "Anzeigen einer Nachricht für Benutzer, die kürzlich der Organisation beigetreten sind."
 
 #: src/templates/admin.html:139
 msgid "Number of days after registration where a user is considered a newcomer"
@@ -3699,22 +3452,15 @@ msgstr "Anzuzeigende Nachricht"
 msgid "From here you can perform actions on entire group of entries at once."
 msgstr "Hier können Aktionen auf ganze Gruppen von Einträgen angewendet werden."
 
-#: src/templates/admin.html:358 src/templates/admin.html:372
-#: src/templates/admin.html:386 src/templates/admin.html:402
-#: src/templates/admin.html:416 src/templates/admin.html:430
-#: src/templates/admin.html:445
+#: src/templates/admin.html:358 src/templates/admin.html:372 src/templates/admin.html:386 src/templates/admin.html:402 src/templates/admin.html:416 src/templates/admin.html:430 src/templates/admin.html:445
 msgid "Toggle display"
 msgstr "Anzeige ausblenden"
 
-#: src/templates/admin.html:358 src/templates/admin.html:372
-#: src/templates/admin.html:386 src/templates/admin.html:402
-#: src/templates/admin.html:416 src/templates/admin.html:430
-#: src/templates/admin.html:445
+#: src/templates/admin.html:358 src/templates/admin.html:372 src/templates/admin.html:386 src/templates/admin.html:402 src/templates/admin.html:416 src/templates/admin.html:430 src/templates/admin.html:445
 msgid "selected"
 msgstr "ausgewählt"
 
-#: src/templates/admin.html:470 src/templates/show.html:526
-#: src/templates/view-edit-toolbar.html:274
+#: src/templates/admin.html:470 src/templates/show.html:526 src/templates/view-edit-toolbar.html:274
 msgid "Unlock"
 msgstr "Entsperren"
 
@@ -3770,9 +3516,7 @@ msgstr "ZIP Archiv"
 msgid "Options"
 msgstr "Optionen"
 
-#: src/templates/export-menu-options.html:5
-#: src/templates/export-menu-options.html:8 src/templates/export-modal.html:51
-#: src/templates/export-modal.html:54
+#: src/templates/export-menu-options.html:5 src/templates/export-menu-options.html:8 src/templates/export-modal.html:51 src/templates/export-modal.html:54
 msgid "Include changelog"
 msgstr "Changelog hinzufügen"
 
@@ -3780,9 +3524,7 @@ msgstr "Changelog hinzufügen"
 msgid "The PDF files will contain the changelog."
 msgstr "Die PDF-Dateien enthalten das Änderungsprotokoll."
 
-#: src/templates/export-menu-options.html:17
-#: src/templates/export-menu-options.html:20 src/templates/export-modal.html:63
-#: src/templates/export-modal.html:66
+#: src/templates/export-menu-options.html:17 src/templates/export-menu-options.html:20 src/templates/export-modal.html:63 src/templates/export-modal.html:66
 msgid "Use PDF/A"
 msgstr "PDF/A verwenden"
 
@@ -3790,8 +3532,7 @@ msgstr "PDF/A verwenden"
 msgid "For long term archiving. Warning: using this option will make the files much bigger!"
 msgstr "Für die Langzeitarchivierung. Achtung: Durch die Verwendung dieser Option werden die Dateien wesentlich größer!"
 
-#: src/templates/export-menu.html:38 src/templates/export-menu.html:41
-#: src/templates/export-modal.html:75 src/templates/export-modal.html:78
+#: src/templates/export-menu.html:38 src/templates/export-menu.html:41 src/templates/export-modal.html:75 src/templates/export-modal.html:78
 msgid "Include JSON"
 msgstr "JSON hinzufügen"
 
@@ -3827,8 +3568,7 @@ msgstr "Anhänge"
 msgid "Displaying %d of %d attached files."
 msgstr "Zeige %d von %d angehängten Dateien an."
 
-#: src/templates/profile.html:122 src/templates/profile.html:148
-#: src/templates/profile.html:157
+#: src/templates/profile.html:122 src/templates/profile.html:148 src/templates/profile.html:157
 msgid "File name"
 msgstr "Dateiname"
 
@@ -3836,8 +3576,7 @@ msgstr "Dateiname"
 msgid "Parent entry"
 msgstr "Übergeordneter Eintrag"
 
-#: src/templates/profile.html:120 src/templates/profile.html:151
-#: src/templates/profile.html:160
+#: src/templates/profile.html:120 src/templates/profile.html:151 src/templates/profile.html:160
 msgid "File size"
 msgstr "Dateigröße"
 
@@ -3911,15 +3650,15 @@ msgstr "Zurücksetzen"
 
 #: src/templates/ucp.html:292
 msgid "Always display your own entries, regardless of the current team"
-msgstr "Eigene Einträge immer anzeigen, unabhängig vom aktuellen Team"
+msgstr "Eigene Einträge immer anzeigen, unabhängig von der aktuellen Organisation"
 
 #: src/templates/ucp.html:302
 msgid "Select the scope for teamgroups"
-msgstr "Filterbereich für Team-Gruppen auswählen"
+msgstr "Filterbereich für Projektteams auswählen"
 
 #: src/templates/ucp.html:303
 msgid "This setting controls which teamgroups will be listed in the permission settings window."
-msgstr "Diese Einstellung steuert, welche Team-Gruppen in den Berechtigungseinstellungen aufgelistet werden."
+msgstr "Diese Einstellung steuert, welche Projektteams in den Berechtigungseinstellungen aufgelistet werden."
 
 #: src/templates/view-edit.html:33
 msgid "%s has requested %s for this entity from %s"
@@ -3965,8 +3704,7 @@ msgstr "Review"
 msgid "Remove"
 msgstr "Entfernen"
 
-#: src/Models/Notifications/ActionRequested.php:42
-#: src/Services/Transform.php:125
+#: src/Models/Notifications/ActionRequested.php:42 src/Services/Transform.php:125
 msgid "%s has requested %s from you."
 msgstr "%s hat %s von Ihnen angefordert."
 
@@ -4148,7 +3886,7 @@ msgstr "Mindestens 3 Zeichen sind für die Suche erforderlich"
 
 #: src/Elabftw/i18n4Js.php:219
 msgid "Unarchive and add to team {{team, string}}"
-msgstr "Entarchivieren und hinzufügen zu Team {{team, string}}"
+msgstr "Entarchivieren und zur Organisation {{team, string}} hinzufügen"
 
 #: src/Controllers/ChemEditorController.php:32
 msgid "Chemical Structure Editor"
@@ -4182,9 +3920,7 @@ msgstr "Dieser Eintrag wird editiert von %s."
 msgid "Instance settings"
 msgstr "Instanzeinstellungen"
 
-#: src/templates/add-container-modal.html:6
-#: src/templates/storage-view-edit.html:29
-#: src/templates/storage-view-edit.html:30
+#: src/templates/add-container-modal.html:6 src/templates/storage-view-edit.html:29 src/templates/storage-view-edit.html:30
 msgid "Add container"
 msgstr "Container hinzufügen"
 
@@ -4196,26 +3932,25 @@ msgstr "Behälterkapazität und Einheit anpassen"
 msgid "Quantity unit"
 msgstr "Mengeneinheit"
 
-#: src/templates/admin.html:28 src/templates/admin.html:501
-#: src/templates/permissions-edit-modal.html:93
+#: src/templates/admin.html:28 src/templates/admin.html:501 src/templates/permissions-edit-modal.html:93
 msgid "User Groups"
-msgstr "Benutzergruppen"
+msgstr "Projektteams"
 
 #: src/templates/admin.html:163
 msgid "A User Group can contain users from different teams. Its main use is to later allow giving permissions to this group."
-msgstr "Eine Benutzergruppe kann Benutzer aus verschiedenen Teams enthalten. Ihr Hauptzweck besteht darin, dieser Gruppe später Berechtigungen zu erteilen."
+msgstr "Ein Projektteam kann Benutzer aus verschiedenen Organisationen enthalten. Sein Hauptzweck besteht darin, diesem Projektteam später Berechtigungen zu erteilen."
 
 #: src/templates/admin.html:165
 msgid "Create user group"
-msgstr "Benutzergruppe erstellen"
+msgstr "Projektteam erstellen"
 
 #: src/templates/admin.html:180
 msgid "Existing user groups"
-msgstr "Vorhandene Benutzergruppen"
+msgstr "Vorhandene Projektteams"
 
 #: src/templates/admin.html:183
 msgid "No user group created yet."
-msgstr "Noch keine Benutzergruppe erstellt."
+msgstr "Noch kein Projektteam erstellt."
 
 #: src/templates/view-edit-target-permissions.html:11
 msgid "Lock down read permissions"
@@ -4227,7 +3962,7 @@ msgstr "Schreibberechtigungen sperren"
 
 #: src/templates/admin.html:291
 msgid "From here you can add, edit or delete the tags for your team. Click the tag to edit it."
-msgstr "Hier können Sie Tags für Ihr Team hinzufügen, bearbeiten oder löschen. Klicken Sie auf ein Tag, um es zu bearbeiten."
+msgstr "Hier können Sie Tags für Ihre Organisation hinzufügen, bearbeiten oder löschen. Klicken Sie auf ein Tag, um es zu bearbeiten."
 
 #: src/templates/admin.html:296
 msgid "Allow users to create new tags"
@@ -4247,7 +3982,7 @@ msgstr "Experiment-Tags"
 
 #: src/templates/admin.html:482 src/templates/permissions-edit-modal.html:46
 msgid "This setting sets a baseline upon which you can add more permissions by selecting teams, user groups or users below."
-msgstr "Diese Einstellung legt eine Basis fest, auf deren Grundlage Sie weitere Berechtigungen hinzufügen können, indem Sie unten Teams, Benutzergruppen oder Benutzer auswählen."
+msgstr "Diese Einstellung legt eine Basis fest, auf deren Grundlage Sie weitere Berechtigungen hinzufügen können, indem Sie unten Organisationen, Projektteams oder Benutzer auswählen."
 
 #: src/templates/chem-editor.html:9
 msgid "Add to compounds database"
@@ -4273,8 +4008,7 @@ msgstr "Suchergebnisse für zusammengesetzte Unterstrukturen"
 msgid "Name unset"
 msgstr "Name nicht festgelegt"
 
-#: src/templates/compounds-view-edit.html:70
-#: src/templates/edit-compound-modal.html:75 src/templates/pdf.html:165
+#: src/templates/compounds-view-edit.html:70 src/templates/edit-compound-modal.html:75 src/templates/pdf.html:165
 msgid "Molecular formula"
 msgstr "Summenformel"
 
@@ -4342,13 +4076,11 @@ msgstr "Suche nach assoziierten Experimenten"
 msgid "IUPAC Name"
 msgstr "IUPAC-Name"
 
-#: src/templates/edit-compound-modal.html:61
-#: src/templates/import-pubchem-modal.html:40
+#: src/templates/edit-compound-modal.html:61 src/templates/import-pubchem-modal.html:40
 msgid "CAS number"
 msgstr "CAS-Nummer"
 
-#: src/templates/edit-compound-modal.html:66
-#: src/templates/import-pubchem-modal.html:45
+#: src/templates/edit-compound-modal.html:66 src/templates/import-pubchem-modal.html:45
 msgid "Please enter a valid CAS number (e.g., 58-08-2)"
 msgstr "Bitte geben Sie eine gültige CAS-Nummer ein (z. B. 58-08-2)"
 
@@ -4360,8 +4092,7 @@ msgstr "EG-Nummer"
 msgid "Please enter a valid EC number (e.g., 200-362-1)"
 msgstr "Bitte geben Sie eine gültige EG-Nummer ein (z. B. 200-362-1)"
 
-#: src/templates/compounds-view-edit.html:69
-#: src/templates/edit-compound-modal.html:76 src/templates/pdf.html:166
+#: src/templates/compounds-view-edit.html:69 src/templates/edit-compound-modal.html:76 src/templates/pdf.html:166
 msgid "Molecular weight"
 msgstr "Molekulargewicht"
 
@@ -4405,8 +4136,7 @@ msgstr "Verwalten von Feldergruppen"
 msgid "Use this feature to group related fields."
 msgstr "Verwenden Sie diese Funktion, um verwandte Felder zu gruppieren."
 
-#: src/templates/field-builder-modal.html:24
-#: src/templates/field-builder-modal.html:156
+#: src/templates/field-builder-modal.html:24 src/templates/field-builder-modal.html:156
 msgid "Update"
 msgstr "Aktualisieren"
 
@@ -4518,9 +4248,7 @@ msgstr "Normal oder Archiviert"
 msgid "Toggle main text"
 msgstr "Haupttext umschalten"
 
-#: src/templates/scheduler-event-view-modal.html:29
-#: src/templates/scheduler-event-view-modal.html:55
-#: src/templates/scheduler-event-view-modal.html:56
+#: src/templates/scheduler-event-view-modal.html:29 src/templates/scheduler-event-view-modal.html:55 src/templates/scheduler-event-view-modal.html:56
 msgid "Search in resources"
 msgstr "Suche in Ressourcen"
 
@@ -4642,11 +4370,11 @@ msgstr "Wählen Sie zwei Revisionen aus, um sie zu vergleichen."
 
 #: src/Services/EmailValidator.php:55
 msgid "An active account already exists with this email. Use the Sysconfig Panel to add user to the requested team."
-msgstr "Unter dieser E-Mail-Adresse ist bereits ein aktives Konto vorhanden. Verwenden Sie das Sysadmin-Kontrollzentrum, um den Benutzer zum gewünschten Team hinzuzufügen."
+msgstr "Unter dieser E-Mail-Adresse ist bereits ein aktives Konto vorhanden. Verwenden Sie das Sysadmin-Kontrollzentrum, um den Benutzer zur gewünschten Organisation hinzuzufügen."
 
 #: src/Services/EmailValidator.php:57
 msgid "An active account already exists with this email. Search for user in the input above without a team filter and use \"Add to team\" action to add the user to your team."
-msgstr "Unter dieser E-Mail-Adresse ist bereits ein aktives Konto vorhanden. Suchen Sie den Benutzer im obigen Eingabefeld ohne Team-Filter und fügen Sie ihn mit der Aktion \"Zum Team hinzufügen\" zu Ihrem Team hinzu."
+msgstr "Unter dieser E-Mail-Adresse ist bereits ein aktives Konto vorhanden. Suchen Sie den Benutzer im obigen Eingabefeld ohne Organisations-Filter und fügen Sie ihn mit der Aktion \"Zur Organisation hinzufügen\" zu Ihrer Organisation hinzu."
 
 #: src/templates/about-elabftw-modal.html:12
 msgid "eLabFTW is a free and open source electronic laboratory notebook crafted by %s and contributors."
@@ -4700,7 +4428,7 @@ msgstr "2FA"
 
 #: src/Elabftw/i18n4Js.php:66
 msgid "Can manage users to teams"
-msgstr "Kann Nutzende Teams zuweisen"
+msgstr "Kann Nutzende Organisationen zuweisen"
 
 #: src/Elabftw/i18n4Js.php:98
 msgid "You must allow at least one permission setting."
@@ -4764,19 +4492,19 @@ msgstr "Speichereinheit mit Containern kann nicht gelöscht werden!"
 
 #: src/Auth/UserLoginValidator.php:58
 msgid "This account is archived in this team and cannot login."
-msgstr "Dieser Account ist in diesem Team archiviert und kann sich nicht anmelden."
+msgstr "Dieser Account ist in dieser Organisation archiviert und kann sich nicht anmelden."
 
 #: web/experiments-categories.php:30
 msgid "Sorry, edition of experiments categories has been disabled for users by your team Admin."
-msgstr "Das Anpassen von Experiment-Kategorien wurde von Ihren Team-Admins deaktiviert."
+msgstr "Das Anpassen von Experiment-Kategorien wurde von Ihren Organisations-Admins deaktiviert."
 
 #: web/experiments-status.php:30
 msgid "Sorry, edition of experiments status has been disabled for users by your team Admin."
-msgstr "Das Anpassen des Experiment-Status wurde von Ihren Team-Admins deaktiviert."
+msgstr "Das Anpassen des Experiment-Status wurde von Ihren Organisations-Admins deaktiviert."
 
 #: web/resources-status.php:31
 msgid "Sorry, edition of resources status has been disabled for users by your team Admin."
-msgstr "Das Anpassen des Ressourcen-Status wurde von Ihren Team-Admins deaktiviert."
+msgstr "Das Anpassen des Ressourcen-Status wurde von Ihren Organisations-Admins deaktiviert."
 
 #: src/templates/admin.html:80
 msgid "Users will be forced to select an existing Template, and will not be able to create a blank entry."
@@ -4802,13 +4530,11 @@ msgstr "Erlaube Benutzern das Erstellen und Bearbeiten des Ressourcenstatus"
 msgid "Resources by category"
 msgstr "Ressourcen nach Kategorie"
 
-#: src/templates/admin.html:473 src/templates/show.html:529
-#: src/templates/view-edit-toolbar.html:341
+#: src/templates/admin.html:473 src/templates/show.html:529 src/templates/view-edit-toolbar.html:341
 msgid "Unarchive"
 msgstr "Unarchivieren"
 
-#: src/templates/create-new-modal.html:10
-#: src/templates/create-new-modal.html:15
+#: src/templates/create-new-modal.html:10 src/templates/create-new-modal.html:15
 msgid "Create a new entry"
 msgstr "Einen neuen Eintrag erstellen"
 
@@ -4840,8 +4566,7 @@ msgstr "Vorlage anschauen"
 msgid "Or create a blank entry"
 msgstr "Oder erstelle einen leeren Eintrag"
 
-#: src/templates/create-new-modal.html:72
-#: src/templates/create-new-modal.html:80
+#: src/templates/create-new-modal.html:72 src/templates/create-new-modal.html:80
 msgid "No category"
 msgstr "Keine Kategorie"
 
@@ -4859,11 +4584,11 @@ msgstr "Die Aktivierung von Sysadmin-Rechten ermöglicht uneingeschränkte Syste
 
 #: src/templates/edit-user-modal.html:39 src/templates/edit-user-modal.html:40
 msgid "Can manage users/teams association"
-msgstr "Kann die Zuordnung von Nutzenden zu Teams bearbeiten."
+msgstr "Kann die Zuordnung von Nutzenden zu Organisationen bearbeiten."
 
 #: src/templates/edit-user-modal.html:45
 msgid "Enable this to allow user to manage association between users and teams. Note: user must be Admin in at least one team."
-msgstr "Diese Einstellung erlaubt es, Nutzende mit Teams zu verknüpfen. Die Person muss in mindestens einem Team Admin sein."
+msgstr "Diese Einstellung erlaubt es, Nutzende mit Organisationen zu verknüpfen. Die Person muss in mindestens einer Organisation Admin sein."
 
 #: src/templates/view-edit-target-permissions.html:4
 msgid "Permissions for the derived entry"
@@ -4875,27 +4600,25 @@ msgstr "Doppelklicke eine Zeile in der folgenden Tabelle, um Benutzer zu bearbei
 
 #: src/templates/experiments-categories.html:9
 msgid "Experiments categories can be associated with an Experiment or an Experiment Template as a Category. They belong to a team and have two main properties: name and color. Examples: Analysis, Measurement, Test, Project XYZ, etc..."
-msgstr "Experiment-Kategorien können einem Experiment oder einer Vorlage zugeordnet werden. Sie gehören zu einem Team und haben zwei Eigenschaften: Name und Farbe. Zum Beispiel: Analyse, Messung, Test, Projekt XYZ usw."
+msgstr "Experiment-Kategorien können einem Experiment oder einer Vorlage zugeordnet werden. Sie gehören zu einer Organisation und haben zwei Eigenschaften: Name und Farbe. Zum Beispiel: Analyse, Messung, Test, Projekt XYZ usw."
 
 #: src/templates/experiments-categories.html:11
 msgid "No experiments categories have been created in this team yet."
-msgstr "In diesem Team wurden noch keine Experimentkategorien erstellt."
+msgstr "In dieser Organisation wurden noch keine Experimentkategorien erstellt."
 
-#: src/templates/experiments-categories.html:13
-#: src/templates/resources-categories.html:13
+#: src/templates/experiments-categories.html:13 src/templates/resources-categories.html:13
 msgid "Category name"
 msgstr "Kategoriename"
 
 #: src/templates/experiments-status.html:9
 msgid "Experiments status can be associated with an Experiment or an Experiment Template as a Status. They belong to a team and have two main properties: name and color. Examples: Running, Done, Need to be redone, Failed, etc..."
-msgstr "Experimente-Status können einem Experiment oder einer Experimentvorlage zugeordnet werden. Sie gehören zu einem Team und haben zwei Eigenschaften: Name und Farbe. Beispiele: Läuft, Beendet, Muss wiederholt werden, Fehlgeschlagen usw."
+msgstr "Experimente-Status können einem Experiment oder einer Experimentvorlage zugeordnet werden. Sie gehören zu einer Organisation und haben zwei Eigenschaften: Name und Farbe. Beispiele: Läuft, Beendet, Muss wiederholt werden, Fehlgeschlagen usw."
 
 #: src/templates/experiments-status.html:11
 msgid "No experiments status have been created in this team yet."
-msgstr "In diesem Team wurde noch kein Experimentstatus erstellt."
+msgstr "In dieser Organisation wurde noch kein Experimentstatus erstellt."
 
-#: src/templates/experiments-status.html:13
-#: src/templates/resources-status.html:13
+#: src/templates/experiments-status.html:13 src/templates/resources-status.html:13
 msgid "Status name"
 msgstr "Statusname"
 
@@ -4973,7 +4696,7 @@ msgstr "Willkommen zur Demo!"
 
 #: src/templates/login-demo.html:30
 msgid "Explore real-life examples of teams in eLabFTW. Select a profile suited to your activity below."
-msgstr "Erkunde Beispiele aus der Praxis von Teams in eLabFTW. Wähle unten ein Profil aus, das zu deiner Tätigkeit passt."
+msgstr "Erkunde Beispiele aus der Praxis von Organisationen in eLabFTW. Wähle unten ein Profil aus, das zu deiner Tätigkeit passt."
 
 #: src/templates/profile.html:130
 msgid "Asc"
@@ -4989,11 +4712,11 @@ msgstr "Erstelle und ändere für Ressourcen verfügbare Kategorien."
 
 #: src/templates/resources-categories.html:9
 msgid "Resources categories can be associated with a Resource or a Resource Template as a Category. They belong to a team and have two main properties: name and color. Examples: Equipment, Chemical, Cell line, Plasmid, Antibody, Microscope, etc..."
-msgstr "Ressourcen-Kategorien können einer Ressource oder einer Vorlage zugeordnet werden. Sie gehören zu einem Team und haben zwei Eigenschaften: Name und Farbe. Zum Beispiel Gerät, Chemikalie, Zelllinie, Plasmid, Antikörper, Mikroskop usw."
+msgstr "Ressourcen-Kategorien können einer Ressource oder einer Vorlage zugeordnet werden. Sie gehören zu einer Organisation und haben zwei Eigenschaften: Name und Farbe. Zum Beispiel Gerät, Chemikalie, Zelllinie, Plasmid, Antikörper, Mikroskop usw."
 
 #: src/templates/resources-categories.html:11
 msgid "No resources categories have been created in this team yet."
-msgstr "In diesem Team wurden noch keine Ressourcenkategorien erstellt."
+msgstr "In dieser Organisation wurden noch keine Ressourcenkategorien erstellt."
 
 #: src/templates/resources-categories.html:12
 msgid "Create new resources category"
@@ -5001,11 +4724,11 @@ msgstr "Erstelle neue Ressourcenkategorie"
 
 #: src/templates/resources-status.html:9
 msgid "Resources status can be associated with a Resource or a Resource Template. They belong to a team and have two main properties: name and color. Examples: In stock, Operational, Maintenance, Processed, etc..."
-msgstr "Ressourcen-Status können einer Ressource oder einer Ressourcenvorlage zugeordnet werden. Sie gehören zu einem Team und haben zwei Eigenschaften: Name und Farbe. Beispiele: Verfügbar, In Betrieb, Wartung, Verarbeitet usw."
+msgstr "Ressourcen-Status können einer Ressource oder einer Ressourcenvorlage zugeordnet werden. Sie gehören zu einer Organisation und haben zwei Eigenschaften: Name und Farbe. Beispiele: Verfügbar, In Betrieb, Wartung, Verarbeitet usw."
 
 #: src/templates/resources-status.html:11
 msgid "No resources status have been created in this team yet."
-msgstr "In diesem Team wurde noch kein Ressourcenstatus erstellt."
+msgstr "In dieser Organisation wurde noch kein Ressourcenstatus erstellt."
 
 #: src/templates/scheduler.html:8
 msgid "Book a resource by clicking on the scheduler."
@@ -5015,13 +4738,11 @@ msgstr "Buchen Sie eine Ressource, indem Sie auf den Terminplaner klicken."
 msgid "Select a scope and search for events."
 msgstr "Wähle einen Filterbereich und suche nach Buchungen."
 
-#: src/templates/scheduler-pick-items-modal.html:13
-#: src/templates/scheduler.html:57
+#: src/templates/scheduler-pick-items-modal.html:13 src/templates/scheduler.html:57
 msgid "Selected items:"
 msgstr "Ausgewählte Ressourcen:"
 
-#: src/templates/scheduler-pick-items-modal.html:24
-#: src/templates/scheduler-review-picked-items-modal.html:20
+#: src/templates/scheduler-pick-items-modal.html:24 src/templates/scheduler-review-picked-items-modal.html:20
 msgid "Create event(s)"
 msgstr "Erstelle Buchung(en)"
 
@@ -5035,7 +4756,7 @@ msgstr "Mehr Filter anzeigen"
 
 #: src/templates/show.html:322
 msgid "No resources categories have been defined for your team. Create some from this page: %sResources Categories%s."
-msgstr "Für Ihr Team wurden noch keine Ressourcen-Kategorien definiert. Erstellen Sie sie über diese Seite: %sRessourcen-Kategorien%s."
+msgstr "Für Ihre Organisation wurden noch keine Ressourcen-Kategorien definiert. Erstellen Sie sie über diese Seite: %sRessourcen-Kategorien%s."
 
 #: src/templates/show.html:525
 msgid "Lock the selected entities"
@@ -5181,13 +4902,11 @@ msgstr "Neue Spaltenüberschrift"
 msgid "Overwrite original file"
 msgstr "Überschreibe Originaldatei"
 
-#: src/Models/Links/AbstractCompoundsLinks.php:145
-#: src/Models/Links/AbstractLinks.php:205
+#: src/Models/Links/AbstractCompoundsLinks.php:145 src/Models/Links/AbstractLinks.php:205
 msgid "Removed"
 msgstr "Entfernt"
 
-#: src/Models/Links/AbstractCompoundsLinks.php:145
-#: src/Models/Links/AbstractLinks.php:205
+#: src/Models/Links/AbstractCompoundsLinks.php:145 src/Models/Links/AbstractLinks.php:205
 msgid "Added"
 msgstr "Hinzugefügt"
 
@@ -5213,14 +4932,13 @@ msgstr "Projekt Monoco"
 
 #: src/templates/admin.html:172
 msgid "Teamgroup name"
-msgstr "Team-Gruppenname"
+msgstr "Name des Projektteams"
 
 #: src/templates/admin.html:201 src/templates/admin.html:207
 msgid "Add user to teamgroup"
-msgstr "Nutzer(in) zur Teamgruppe hinzufügen"
+msgstr "Nutzer(in) zum Projektteam hinzufügen"
 
-#: src/templates/bookings-email-modal.html:5
-#: src/templates/bookings-email-modal.html:10
+#: src/templates/bookings-email-modal.html:5 src/templates/bookings-email-modal.html:10
 msgid "Send an email to users who booked this resource"
 msgstr "E-Mail an Nutzende senden, die diese Ressource gebucht haben"
 
@@ -5320,9 +5038,7 @@ msgstr "Hier ist noch nichts. Oben rechts auf ‚Erstellen‘ klicken, um das er
 msgid "Beta Notice: The spreadsheet editor is currently in beta (preview release) and should be used with caution. Please avoid saving any precious data within it. Additionally, files containing formulas or calculations will not be rendered as they originally appear, since the editor functions more as a text-based tool at this stage rather than a full spreadsheet engine. Yes, we will add calculation eventually. As you can imagine, re-implementing a spreadsheet editor takes time."
 msgstr "Beta-Hinweis: Der Tabellenkalkulationseditor befindet sich derzeit in der Beta-Phase (Vorabversion) und sollte mit Vorsicht verwendet werden. Bitte speichern Sie keine wertvollen Daten darin. Außerdem werden Dateien mit Formeln oder Berechnungen nicht so dargestellt, wie sie ursprünglich erscheinen, da der Editor derzeit eher als textbasiertes Tool und nicht als vollwertige Tabellenkalkulations-Engine fungiert. Ja, wir werden Berechnungen irgendwann hinzufügen. Wie Sie sich vorstellen können, braucht die Neuimplementierung eines Tabellenkalkulationseditors Zeit."
 
-#: src/templates/spreadsheet-editor.html:2
-#: src/templates/spreadsheet-editor.html:4
-#: src/templates/spreadsheet-editor.html:17
+#: src/templates/spreadsheet-editor.html:2 src/templates/spreadsheet-editor.html:4 src/templates/spreadsheet-editor.html:17
 msgid "Spreadsheet Editor"
 msgstr "Tabellenkalkulationseditor"
 
@@ -5372,7 +5088,7 @@ msgstr "Sperre aufheben"
 
 #: src/Elabftw/i18n4Js.php:56
 msgid "Add selected users to team"
-msgstr "Ausgewählte Benutzer zum Team hinzufügen"
+msgstr "Ausgewählte Benutzer zur Organisation hinzufügen"
 
 #: src/Elabftw/i18n4Js.php:165
 msgid "Warning: current OpenCloning version is incompatible with this version of eLabFTW."
@@ -5388,11 +5104,11 @@ msgstr "Aktivieren Sie diese Option, um dem Benutzer die Verwaltung von Lagerort
 
 #: src/templates/editusers.html:9
 msgid "Show users from all teams"
-msgstr "Benutzer aus allen Teams anzeigen"
+msgstr "Benutzer aus allen Organisationen anzeigen"
 
 #: src/templates/head.html:95
 msgid "Team experiments"
-msgstr "Team-Experimente"
+msgstr "Organisations-Experimente"
 
 #: src/Controllers/ExperimentsCategoriesController.php:33
 msgid "Experiment categories"
@@ -5404,7 +5120,7 @@ msgstr "Status des Experiments"
 
 #: src/templates/head.html:132
 msgid "Team resources"
-msgstr "Team-Ressourcen"
+msgstr "Organisations-Ressourcen"
 
 #: src/Controllers/DatabaseController.php:43 src/Enums/EntityType.php:171
 msgid "Resource templates"
@@ -5500,7 +5216,7 @@ msgstr "Unterzeichnen"
 
 #: src/Models/AbstractEntity.php:1149
 msgid "The selected user cannot be assigned ownership in the current team context."
-msgstr "Der ausgewählte Benutzer kann im aktuellen Teamkontext nicht der Besitzer werden."
+msgstr "Der ausgewählte Benutzer kann im aktuellen Organisationskontext nicht der Besitzer werden."
 
 #: src/Models/Dspace.php:204
 msgid "DSpace login did not return an Authorization header."
@@ -5524,10 +5240,9 @@ msgstr "Dieser Schritt ist unveränderbar: er kann nicht verändert werden."
 
 #: web/resources-categories.php:30
 msgid "Sorry, edition of resources categories has been disabled for users by your team Admin."
-msgstr "Entschuldigung, das Verändern von Ressourcen-Kategorien durch Benutzer wurden durch Ihren Team-Administrator deaktiviert."
+msgstr "Entschuldigung, das Verändern von Ressourcen-Kategorien durch Benutzer wurden durch Ihren Organisations-Administrator deaktiviert."
 
-#: src/templates/admin.html:322 src/templates/admin.html:338
-#: src/templates/admin.html:339 src/templates/favtags-panel.html:17
+#: src/templates/admin.html:322 src/templates/admin.html:338 src/templates/admin.html:339 src/templates/favtags-panel.html:17
 msgid "Show tagged resources"
 msgstr "Getaggte Ressourcen anzeigen"
 
@@ -5619,8 +5334,7 @@ msgstr "Hinweis: Neue Benutzer müssen die Schaltfläche \"Passwort vergessen\" 
 msgid "Internal ID (optional)"
 msgstr "Interne ID (optional)"
 
-#: src/templates/export-menu-dspace-modal.html:6
-#: src/templates/export-menu.html:144
+#: src/templates/export-menu-dspace-modal.html:6 src/templates/export-menu.html:144
 msgid "Export to DSpace"
 msgstr "Zu DSpace exportieren"
 
@@ -5740,8 +5454,7 @@ msgstr "IDP-zugehörige Endpunkte bearbeiten"
 msgid "Endpoints associated with this IDP"
 msgstr "Mit diesem IDP verbundene Endpunkte"
 
-#: src/templates/idp-endpoints-modal.html:18
-#: src/templates/idp-endpoints-modal.html:54
+#: src/templates/idp-endpoints-modal.html:18 src/templates/idp-endpoints-modal.html:54
 msgid "Binding"
 msgstr "Bindung"
 
@@ -5749,8 +5462,7 @@ msgstr "Bindung"
 msgid "Location"
 msgstr "Ort"
 
-#: src/templates/idp-endpoints-modal.html:20
-#: src/templates/idp-endpoints-modal.html:47
+#: src/templates/idp-endpoints-modal.html:20 src/templates/idp-endpoints-modal.html:47
 msgid "Service type"
 msgstr "Transfer Typ"
 
@@ -5794,9 +5506,7 @@ msgstr "Endpunkt löschen"
 msgid "Which attribute should be used for the email?"
 msgstr "Welches Attribut sollte für die E-Mail verwendet werden?"
 
-#: src/templates/idp-modal.html:29 src/templates/idp-modal.html:36
-#: src/templates/idp-modal.html:43 src/templates/idp-modal.html:50
-#: src/templates/idp-modal.html:57 src/templates/idp-modal.html:64
+#: src/templates/idp-modal.html:29 src/templates/idp-modal.html:36 src/templates/idp-modal.html:43 src/templates/idp-modal.html:50 src/templates/idp-modal.html:57 src/templates/idp-modal.html:64
 msgid "Note: this attribute will not be synchronized from refresh action."
 msgstr "Hinweis: Dieses Attribut wird nicht mit einer Aktualisierung synchronisiert."
 
@@ -5810,7 +5520,7 @@ msgstr "Welches Attribut sollte für den Nachnamen verwendet werden?"
 
 #: src/templates/idp-modal.html:47
 msgid "Which attribute should be used for the team name? (optional)"
-msgstr "Welches Attribut soll für den Teamnamen verwendet werden? (optional)"
+msgstr "Welches Attribut soll für den Organisationsnamen verwendet werden? (optional)"
 
 #: src/templates/idp-modal.html:54
 msgid "Which attribute should be used for the internal id (optional)"
@@ -5826,7 +5536,7 @@ msgstr "Sie sind dabei, die Rechte an diesem Eintrag auf einen anderen Benutzer 
 
 #: src/templates/ownership-transfer-modal.html:27
 msgid "As an admin, you can select the team associated with the user who will receive ownership. Please note that once transferred to another team, the entry is managed by that team’s administrators."
-msgstr "Als Administrator können Sie das Team auswählen, das mit dem Benutzer verbunden ist und das Eigentum an dem Eintrag erhalten soll. Bitte beachten Sie, dass der Eintrag, sobald er an ein anderes Team übertragen wurde, von den Administratoren des anderen Teams verwaltet wird."
+msgstr "Als Administrator können Sie die Organisation auswählen, die mit dem Benutzer verbunden ist und das Eigentum an dem Eintrag erhalten soll. Bitte beachten Sie, dass der Eintrag, sobald er an eine andere Organisation übertragen wurde, von den Administratoren der anderen Organisation verwaltet wird."
 
 #: src/templates/ownership-transfer-modal.html:44
 msgid "Current owner"
@@ -5968,8 +5678,7 @@ msgstr "Erlauben Sie Benutzern, Ressourcen zu erstellen"
 msgid "Allow users to create resources templates"
 msgstr "Erlauben Sie Benutzern, Ressourcenvorlagen zu erstellen"
 
-#: src/templates/categories-status-index.macro.html:39
-#: src/templates/categories-status-index.macro.html:40
+#: src/templates/categories-status-index.macro.html:39 src/templates/categories-status-index.macro.html:40
 msgid "Mark as private"
 msgstr "Als privat markieren"
 
@@ -6001,7 +5710,7 @@ msgstr "Geben Sie Ihren Text hier ein"
 
 #: src/templates/sysconfig.html:1099
 msgid "Synchronize the local teams with the teams sent by LDAP server"
-msgstr "Lokale Teams mit vom LDAP-Server gesendeten Teams synchronisieren"
+msgstr "Lokale Organisationen mit vom LDAP-Server gesendeten Organisationen synchronisieren"
 
 #: src/templates/ucp.html:380
 msgid "Multi-factor authentication secret"
@@ -6021,7 +5730,7 @@ msgstr "Aufgabe hinzufügen"
 
 #: src/Elabftw/i18n4Js.php:58
 msgid "All teams"
-msgstr "Alle Teams"
+msgstr "Alle Organisationen"
 
 #: src/Elabftw/i18n4Js.php:61
 msgid "Association date"
@@ -6057,7 +5766,7 @@ msgstr "ID"
 
 #: src/Elabftw/i18n4Js.php:153
 msgid "My teams"
-msgstr "Meine Teams"
+msgstr "Meine Organisationen"
 
 #: src/Elabftw/i18n4Js.php:156
 msgid "A new version is available!"
@@ -6081,11 +5790,11 @@ msgstr "Versionshinweise lesen"
 
 #: src/Elabftw/i18n4Js.php:184
 msgid "These RORs apply to the whole instance and are inherited by all teams."
-msgstr "Diese RORs gelten für die gesamte Instanz und werden an alle Teams vererbt."
+msgstr "Diese RORs gelten für die gesamte Instanz und werden an alle Organisationen vererbt."
 
 #: src/Elabftw/i18n4Js.php:185
 msgid "These RORs apply only to the current team."
-msgstr "Diese RORs gelten nur für das aktuelle Team."
+msgstr "Diese RORs gelten nur für die aktuelle Organisation."
 
 #: src/Elabftw/i18n4Js.php:186
 msgid "These RORs apply only to your account."
@@ -6121,15 +5830,15 @@ msgstr "Ressourcen"
 
 #: src/Models/AbstractConcreteEntity.php:53
 msgid "Your team administrator has disabled creating %s without using a template."
-msgstr "Ihr Team-Administrator hat das Erstellen von %s ohne Vorlage deaktiviert."
+msgstr "Ihr Organisations-Administrator hat das Erstellen von %s ohne Vorlage deaktiviert."
 
 #: src/Models/AbstractEntity.php:1420
 msgid "You cannot change the team parameter for ownership. Only an administrator can perform cross-team transfers."
-msgstr "Sie können das Team für die Eigentümerschaft nicht ändern. Nur ein Administrator kann Übertragungen zwischen Teams durchführen."
+msgstr "Sie können die Organisation für die Eigentümerschaft nicht ändern. Nur ein Administrator kann Übertragungen zwischen Organisationen durchführen."
 
 #: src/Models/AbstractEntity.php:1425
 msgid "The selected user is not a member of your team or the specified target team."
-msgstr "Der ausgewählte Benutzer ist weder Mitglied Ihres Teams noch des angegebenen Zielteams."
+msgstr "Der ausgewählte Benutzer ist weder Mitglied Ihrer Organisation noch der angegebenen Zielorganisation."
 
 #: src/Elabftw/MetadataHelpers.php:148 src/Elabftw/MetadataHelpers.php:152
 msgid "Invalid metadata JSON provided."
@@ -6163,42 +5872,35 @@ msgstr "Verwendung einer Ressourcenvorlage erzwingen"
 msgid "Users will be forced to select an existing Resource Template, and will not be able to create a blank entry."
 msgstr "Nutzende müssen eine vorhandene Ressourcenvorlage auswählen und können keinen leeren Eintrag erstellen."
 
-#: src/templates/admin.html:123 src/templates/profile.html:90
-#: src/templates/sysconfig.html:271
+#: src/templates/admin.html:123 src/templates/profile.html:90 src/templates/sysconfig.html:271
 msgid "Research Organization Registry (ROR)"
 msgstr "Research Organization Registry (ROR)"
 
-#: src/templates/admin.html:493 src/templates/admin.html:498
-#: src/templates/permissions-edit-modal.html:81
-#: src/templates/permissions-edit-modal.html:88
+#: src/templates/admin.html:493 src/templates/admin.html:498 src/templates/permissions-edit-modal.html:81 src/templates/permissions-edit-modal.html:88
 msgid "Search for user team"
-msgstr "Nach Team des Benutzers suchen"
+msgstr "Nach Organisation des Benutzers suchen"
 
 #: src/templates/admin.html:498 src/templates/permissions-edit-modal.html:88
 msgid "Search for teams"
-msgstr "Nach Teams suchen"
+msgstr "Nach Organisationen suchen"
 
 #: src/templates/admin.html:502 src/templates/permissions-edit-modal.html:99
 msgid "Selecting a user group here will give access to all users of this group."
-msgstr "Wenn Sie hier eine Benutzergruppe auswählen, erhalten alle Benutzer dieser Gruppe Zugriff."
+msgstr "Wenn Sie hier ein Projektteam auswählen, erhalten alle Mitglieder dieses Projektteams Zugriff."
 
-#: src/templates/admin.html:505 src/templates/admin.html:510
-#: src/templates/permissions-edit-modal.html:102
-#: src/templates/permissions-edit-modal.html:108
+#: src/templates/admin.html:505 src/templates/admin.html:510 src/templates/permissions-edit-modal.html:102 src/templates/permissions-edit-modal.html:108
 msgid "Search for user group"
-msgstr "Nach Benutzergruppe suchen"
+msgstr "Nach Projektteam suchen"
 
 #: src/templates/admin.html:510 src/templates/permissions-edit-modal.html:108
 msgid "Search for user groups"
-msgstr "Nach Benutzergruppen suchen"
+msgstr "Nach Projektteams suchen"
 
 #: src/templates/admin.html:514 src/templates/permissions-edit-modal.html:112
 msgid "You can select specific users to give access to."
 msgstr "Sie können bestimmte Benutzer auswählen, denen Sie Zugriff gewähren möchten."
 
-#: src/templates/admin.html:517 src/templates/admin.html:519
-#: src/templates/permissions-edit-modal.html:115
-#: src/templates/permissions-edit-modal.html:123
+#: src/templates/admin.html:517 src/templates/admin.html:519 src/templates/permissions-edit-modal.html:115 src/templates/permissions-edit-modal.html:123
 msgid "Search for users"
 msgstr "Nach Benutzern suchen"
 
@@ -6250,8 +5952,7 @@ msgstr "Farbe ändern"
 msgid "Manage ROR associations"
 msgstr "ROR-Zuordnungen verwalten"
 
-#: src/templates/field-builder-modal.html:10
-#: src/templates/field-builder-modal.html:53
+#: src/templates/field-builder-modal.html:10 src/templates/field-builder-modal.html:53
 msgid "Add a custom field"
 msgstr "Benutzerdefiniertes Feld hinzufügen"
 
@@ -6301,11 +6002,11 @@ msgstr "Zur obersten Ebene verschieben"
 
 #: src/templates/ownership-transfer-modal.html:7
 msgid "You are about to transfer ownership of the selected entries to another user of your team. Ownership of the entries and all associated content (including uploads, comments, and links) will be transferred."
-msgstr "Sie sind dabei, das Eigentum an den ausgewählten Einträgen auf einen anderen Benutzer Ihres Teams zu übertragen. Das Eigentum an den Einträgen und allen zugehörigen Inhalten (einschließlich Uploads, Kommentaren und Verknüpfungen) wird übertragen."
+msgstr "Sie sind dabei, das Eigentum an den ausgewählten Einträgen auf einen anderen Benutzer Ihrer Organisation zu übertragen. Das Eigentum an den Einträgen und allen zugehörigen Inhalten (einschließlich Uploads, Kommentaren und Verknüpfungen) wird übertragen."
 
 #: src/templates/ownership-transfer-modal.html:9
 msgid "You are about to transfer ownership of this entry to another user. After the transfer, they will become the owner, and you may lose access if you do not have permission to view it. If you want to transfer an entry to another team, contact an Admin."
-msgstr "Sie sind dabei, das Eigentum an diesem Eintrag auf einen anderen Benutzer zu übertragen. Nach der Übertragung wird dieser Benutzer zum Besitzer, und Sie verlieren möglicherweise den Zugriff, wenn Sie keine Berechtigung zum Anzeigen haben. Wenn Sie einen Eintrag an ein anderes Team übertragen möchten, wenden Sie sich an einen Admin."
+msgstr "Sie sind dabei, das Eigentum an diesem Eintrag auf einen anderen Benutzer zu übertragen. Nach der Übertragung wird dieser Benutzer zum Besitzer, und Sie verlieren möglicherweise den Zugriff, wenn Sie keine Berechtigung zum Anzeigen haben. Wenn Sie einen Eintrag an eine andere Organisation übertragen möchten, wenden Sie sich an einen Admin."
 
 #: src/templates/pdf.html:60
 msgid "This document has been last signed by %s on %s."
@@ -6321,7 +6022,7 @@ msgstr "Zugehörige Organisationen:"
 
 #: src/templates/permissions-edit-modal.html:54
 msgid "Additionally, you can pair the Base permissions with specific combinations of teams, users, or user groups."
-msgstr "Zusätzlich können Sie die Basisberechtigungen mit bestimmten Kombinationen aus Teams, Benutzern oder Benutzergruppen kombinieren."
+msgstr "Zusätzlich können Sie die Basisberechtigungen mit bestimmten Kombinationen aus Organisationen, Benutzern oder Projektteams kombinieren."
 
 #: src/templates/permissions-edit-modal.html:146
 msgid "Apply to Read & Write"
@@ -6335,8 +6036,7 @@ msgstr "Inhalt ein-/ausblenden "
 msgid "Users who booked this resource"
 msgstr "Benutzer, die diese Ressource gebucht haben"
 
-#: src/templates/scheduler-event-delete-modal.html:21
-#: src/templates/scheduler-event-delete-modal.html:27
+#: src/templates/scheduler-event-delete-modal.html:21 src/templates/scheduler-event-delete-modal.html:27
 msgid "Time direction"
 msgstr "Zeitrichtung"
 
@@ -6368,8 +6068,7 @@ msgstr "Monat"
 msgid "years"
 msgstr "Jahre"
 
-#: src/templates/scheduler-event-delete-modal.html:42
-#: src/templates/scheduler-event-edit-modal.html:19
+#: src/templates/scheduler-event-delete-modal.html:42 src/templates/scheduler-event-edit-modal.html:19
 msgid "Back"
 msgstr "Zurück"
 
@@ -6403,11 +6102,11 @@ msgstr "Metadaten"
 
 #: src/templates/show.html:170 src/templates/show.html:171
 msgid "Filter group"
-msgstr "Filtergruppe"
+msgstr "Projektteam filtern"
 
 #: src/templates/show.html:172
 msgid "Select group"
-msgstr "Gruppe auswählen"
+msgstr "Projektteam auswählen"
 
 #: src/templates/show.html:200
 msgid "Date to"
@@ -6433,8 +6132,7 @@ msgstr "Anzahl der Container für %s"
 msgid "Increase containers for %s"
 msgstr "Anzahl der Container für %s erhöhen"
 
-#: src/templates/storage-list.html:63 src/templates/storage-list.html:66
-#: src/templates/storage-list.html:110 src/templates/storage-list.html:114
+#: src/templates/storage-list.html:63 src/templates/storage-list.html:66 src/templates/storage-list.html:110 src/templates/storage-list.html:114
 msgid "Move here: %s"
 msgstr "Hierher verschieben: %s"
 
@@ -6506,8 +6204,7 @@ msgstr "Bild annotieren"
 msgid "JSON editor"
 msgstr "JSON-Editor"
 
-#: src/templates/spreadsheet-editor.html:3
-#: src/templates/upload-dropdown-menu.html:62
+#: src/templates/spreadsheet-editor.html:3 src/templates/upload-dropdown-menu.html:62
 msgid "Spreadsheet editor"
 msgstr "Tabellenkalkulationseditor"
 
@@ -6515,8 +6212,7 @@ msgstr "Tabellenkalkulationseditor"
 msgid "Preview"
 msgstr "Vorschau"
 
-#: src/templates/view-edit-toolbar.html:315
-#: src/templates/view-edit-toolbar.html:316
+#: src/templates/view-edit-toolbar.html:315 src/templates/view-edit-toolbar.html:316
 msgid "Create template from entry"
 msgstr "Vorlage aus Eintrag erstellen"
 
@@ -6526,7 +6222,7 @@ msgstr "Eintrag wurde von %s am %s um %s signiert"
 
 #: src/Auth/LoginFlow.php:38
 msgid "This account is archived in all teams and cannot login."
-msgstr "Dieses Konto ist in allen Teams archiviert; eine Anmeldung ist nicht möglich."
+msgstr "Dieses Konto ist in allen Organisationen archiviert; eine Anmeldung ist nicht möglich."
 
 #. GPT: «extra_fields» peut être traduit, mais je le garde tel quel car il ressemble à un nom de champ technique.
 #: src/Elabftw/MetadataHelpers.php:125
@@ -6645,7 +6341,7 @@ msgstr "Diese Aktion ist für einen archivierten Eintrag nicht erlaubt."
 
 #: src/Models/AbstractStatus.php:150
 msgid "Only a team Admin can modify the visibility."
-msgstr "Nur ein Team-Admin kann die Sichtbarkeit ändern."
+msgstr "Nur ein Organisations-Admin kann die Sichtbarkeit ändern."
 
 #: src/templates/admin.html:98
 msgid "Allow users to create and edit experiment status"
@@ -6713,18 +6409,17 @@ msgstr "Ende des Haupttexts"
 
 #: src/templates/experiments-status.html:9
 msgid "Experiment status can be associated with an Experiment or an Experiment Template as a Status. They belong to a team and have two main properties: name and color. Examples: Running, Done, Need to be redone, Failed, etc..."
-msgstr "Experiment-Status können einem Experiment oder einer Experimentvorlage als Status zugeordnet werden. Sie gehören zu einem Team und haben zwei Haupteigenschaften: Name und Farbe. Beispiele: Läuft, Beendet, Muss wiederholt werden, Fehlgeschlagen usw."
+msgstr "Experiment-Status können einem Experiment oder einer Experimentvorlage als Status zugeordnet werden. Sie gehören zu einer Organisation und haben zwei Haupteigenschaften: Name und Farbe. Beispiele: Läuft, Beendet, Muss wiederholt werden, Fehlgeschlagen usw."
 
 #: src/templates/experiments-status.html:11
 msgid "No experiment status have been created in this team yet."
-msgstr "In diesem Team wurden noch keine Experiment-Status erstellt."
+msgstr "In dieser Organisation wurden noch keine Experiment-Status erstellt."
 
 #: src/templates/experiments-status.html:12
 msgid "Create new experiment status"
 msgstr "Neuen Experiment-Status erstellen"
 
-#: src/templates/field-builder-modal.html:144
-#: src/templates/field-builder-modal.html:145
+#: src/templates/field-builder-modal.html:144 src/templates/field-builder-modal.html:145
 msgid "Allow multiple values?"
 msgstr "Mehrere Werte zulassen?"
 
@@ -6736,8 +6431,7 @@ msgstr "Benutzeroberfläche"
 msgid "Appearance"
 msgstr "Erscheinungsbild"
 
-#: src/templates/interface.html:6 src/templates/ucp.html:582
-#: src/templates/ucp.html:585
+#: src/templates/interface.html:6 src/templates/ucp.html:582 src/templates/ucp.html:585
 msgid "Theme"
 msgstr "Farbschema"
 
@@ -6779,11 +6473,11 @@ msgstr "Mindestens ein Sonderzeichen"
 
 #: src/templates/resources-categories.html:9
 msgid "Resource categories can be associated with a Resource or a Resource Template as a Category. They belong to a team and have two main properties: name and color. Examples: Equipment, Chemical, Cell line, Plasmid, Antibody, Microscope, etc..."
-msgstr "Ressourcen-Kategorien können einer Ressource oder einer Ressourcenvorlage als Kategorie zugeordnet werden. Sie gehören zu einem Team und haben zwei Haupteigenschaften: Name und Farbe. Beispiele: Gerät, Chemikalie, Zelllinie, Plasmid, Antikörper, Mikroskop usw."
+msgstr "Ressourcen-Kategorien können einer Ressource oder einer Ressourcenvorlage als Kategorie zugeordnet werden. Sie gehören zu einer Organisation und haben zwei Haupteigenschaften: Name und Farbe. Beispiele: Gerät, Chemikalie, Zelllinie, Plasmid, Antikörper, Mikroskop usw."
 
 #: src/templates/resources-categories.html:11
 msgid "No resource categories have been created in this team yet."
-msgstr "In diesem Team wurden noch keine Ressourcen-Kategorien erstellt."
+msgstr "In dieser Organisation wurden noch keine Ressourcen-Kategorien erstellt."
 
 #: src/templates/resources-categories.html:12
 msgid "Create new resource category"
@@ -6791,11 +6485,11 @@ msgstr "Neue Ressourcen-Kategorie erstellen"
 
 #: src/templates/resources-status.html:9
 msgid "Resource status can be associated with a Resource or a Resource Template. They belong to a team and have two main properties: name and color. Examples: In stock, Operational, Maintenance, Processed, etc..."
-msgstr "Ressourcen-Status können einer Ressource oder einer Ressourcenvorlage zugeordnet werden. Sie gehören zu einem Team und haben zwei Haupteigenschaften: Name und Farbe. Beispiele: Verfügbar, In Betrieb, Wartung, Verarbeitet usw."
+msgstr "Ressourcen-Status können einer Ressource oder einer Ressourcenvorlage zugeordnet werden. Sie gehören zu einer Organisation und haben zwei Haupteigenschaften: Name und Farbe. Beispiele: Verfügbar, In Betrieb, Wartung, Verarbeitet usw."
 
 #: src/templates/resources-status.html:11
 msgid "No resource status have been created in this team yet."
-msgstr "In diesem Team wurden noch keine Ressourcen-Status erstellt."
+msgstr "In dieser Organisation wurden noch keine Ressourcen-Status erstellt."
 
 #: src/templates/selected-entities-delete-modal.html:5
 msgid "Delete your entries"

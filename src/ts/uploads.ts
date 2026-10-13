@@ -33,6 +33,7 @@ import { notify } from './notify';
 import { read as readXlsx, utils as xlsxUtils } from '@e965/xlsx';
 import { on } from './handlers';
 import { createGroupedSortables } from './grouped-sortables';
+import './excalidraw';
 
 type Cell = string | number | boolean | null;
 let spreadsheetUpload: { id: number; name: string } | null = null;
