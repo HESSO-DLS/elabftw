@@ -30,4 +30,7 @@ enum Notifications: int
     case OnboardingEmail = 80;
     case ActionRequested = 90;
     case WebhookDisabled = 100;
+    // fork: instrument logbook. Kept outside the upstream range (upstream uses 100 for WebhookDisabled since 6.1),
+    // older rows with 100 are moved by src/sql/fork/notifications.sql
+    case LogbookAlert = 1100;
 }

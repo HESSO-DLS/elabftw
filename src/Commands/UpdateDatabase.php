@@ -77,6 +77,7 @@ final class UpdateDatabase extends Command
         // fork tables live outside the upstream schema numbering, these files are idempotent and always run
         $ForkSql = new Sql(new Fs(new LocalFilesystemAdapter(dirname(__DIR__) . '/sql')), $output);
         $ForkSql->execFile('fork/whiteboard.sql');
+        $ForkSql->execFile('fork/notifications.sql');
         return Command::SUCCESS;
     }
 }

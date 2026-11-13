@@ -17,10 +17,11 @@ use Elabftw\Elabftw\BuildInfo;
 use Elabftw\Enums\Notifications;
 use Elabftw\Exceptions\ImproperActionException;
 use Elabftw\Models\Notifications\BookingApprovalUpdated;
+use Elabftw\Models\Notifications\LogbookAlert;
 
+use function htmlspecialchars;
 use function sprintf;
 use function _;
-use function htmlspecialchars;
 
 /**
  * When values need to be transformed before display
@@ -163,6 +164,14 @@ final class Transform
                         _('A webhook was disabled after too many failed deliveries: %s'),
                         htmlspecialchars($notif['body']['url'], ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8'),
                     ),
+                    $notif['created_at'],
+                ),
+            Notifications::LogbookAlert =>
+                sprintf(
+                    '<span data-action="ack-notif" data-id="%d" data-href="experiments.php?mode=view&amp;id=%d">%s</span>' . $relativeMoment,
+                    (int) $notif['id'],
+                    (int) $notif['body']['entry_id'],
+                    htmlspecialchars(LogbookAlert::getWebMessage($notif['body']), ENT_QUOTES),
                     $notif['created_at'],
                 ),
             default => throw new ImproperActionException('Invalid notification type.'),
