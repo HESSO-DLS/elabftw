@@ -17,7 +17,7 @@ import i18next from './i18n';
 import { ApiC } from './api';
 import { entity } from './getEntity';
 import { notify } from './notify';
-import { addAutocompleteToLinkInputs, reloadElements } from './misc';
+import { reloadElements } from './misc';
 import { LINK_CREATED_EVENT } from './link-events';
 import type { LinkCreatedDetail } from './link-events';
 
@@ -377,8 +377,8 @@ const setSaving = (state: boolean): void => {
 const refresh = async (): Promise<void> => {
   await fetchStatus();
   // the new entry shows up as a related experiment link
+  // link inputs get their autocomplete on focus since 6.1 (initAutocompletes), nothing to re-attach
   await reloadElements(['linksDiv']).catch(() => {});
-  addAutocompleteToLinkInputs();
   decorate();
 };
 
