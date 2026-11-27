@@ -75,7 +75,7 @@ final class UpdateDatabase extends Command
             $output->writeln(sprintf('<info>Database is up to date (legacy schema %d).</info>', $newSchema));
         }
         // fork tables live outside the upstream schema numbering, these files are idempotent and always run
-        $ForkSql = new Sql(new Fs(new LocalFilesystemAdapter(dirname(__DIR__) . '/sql')), $output);
+        $ForkSql = new Sql($this->sqlFs, $output);
         $ForkSql->execFile('fork/whiteboard.sql');
         $ForkSql->execFile('fork/notifications.sql');
         return Command::SUCCESS;
