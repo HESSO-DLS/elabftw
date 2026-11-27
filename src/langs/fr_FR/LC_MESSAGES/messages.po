@@ -33,7 +33,7 @@ msgstr "Vous n’usurpez l’identité de personne."
 
 #: src/Auth/Impersonation.php:155
 msgid "This user cannot be impersonated because their account is not active in any team."
-msgstr "Il n'est pas possible de se faire passer pour cet utilisateur, car son compte n'est actif dans aucune équipe."
+msgstr "Il n'est pas possible de se faire passer pour cet utilisateur, car son compte n'est actif dans aucune organisation."
 
 #: src/Auth/Impersonation.php:161
 msgid "You cannot impersonate yourself."
@@ -41,7 +41,7 @@ msgstr "Vous ne pouvez pas usurper votre propre identité."
 
 #: src/Auth/Impersonation.php:165
 msgid "This user cannot be impersonated because their account is not active in this team."
-msgstr "Il est impossible de se faire passer pour cet utilisateur, car son compte n’est pas actif dans cette équipe."
+msgstr "Il est impossible de se faire passer pour cet utilisateur, car son compte n’est pas actif dans cette organisation."
 
 #: src/Auth/Impersonation.php:171
 msgid "Impersonating users is not allowed for Admins on this instance."
@@ -53,7 +53,7 @@ msgstr "Les administrateurs ne peuvent se faire passer que pour des utilisateurs
 
 #: src/Auth/Impersonation.php:194
 msgid "This user is also in a team where you are not Admin: you cannot impersonate them."
-msgstr "Cet utilisateur fait également partie d’une équipe dont vous n’êtes pas administrateur : vous ne pouvez pas usurper son identité."
+msgstr "Cet utilisateur fait également partie d’une organisation dont vous n’êtes pas administrateur : vous ne pouvez pas usurper son identité."
 
 #: src/Auth/ImpersonationGuard.php:115
 msgid "Impersonation is read-only: this action is not possible while impersonating a user."
@@ -94,19 +94,19 @@ msgstr "Impossible de trouver l’attribut « %s » dans la réponse du fourniss
 
 #: src/Auth/Saml.php:328 src/Auth/Saml.php:399
 msgid "Could not find team(s) in IDP response!"
-msgstr "Impossible de trouver une ou plusieurs équipes dans la réponse IDP !"
+msgstr "Impossible de trouver une ou plusieurs organisations dans la réponse IDP !"
 
 #: src/Auth/Saml.php:337
 msgid "Could not find team ID to assign user!"
-msgstr "Impossible de trouver l'identifiant de l'équipe pour attribuer l'utilisateur !"
+msgstr "Impossible de trouver l'identifiant de l'organisation pour attribuer l'utilisateur !"
 
 #: src/Auth/Saml.php:392
 msgid "Cannot synchronize team(s) from IDP if no value is set for looking up team(s) in IDP response!"
-msgstr "Impossible de synchroniser une ou plusieurs équipes depuis l'IDP si aucune valeur n'est définie pour la recherche d'une ou plusieurs équipes dans la réponse de l'IDP !"
+msgstr "Impossible de synchroniser une ou plusieurs organisations depuis l'IDP si aucune valeur n'est définie pour la recherche d'une ou plusieurs organisations dans la réponse de l'IDP !"
 
 #: src/Auth/Saml.php:425
 msgid "Invalid team attribute returned by IDP."
-msgstr "Attribut d’équipe non valide renvoyé par le fournisseur d’identité."
+msgstr "Attribut d’organisation non valide renvoyé par le fournisseur d’identité."
 
 #: src/Auth/UserLoginValidator.php:58
 msgid "This account is archived in this team and cannot login."
@@ -166,7 +166,7 @@ msgstr "Statuts des ressources"
 
 #: src/Controllers/LoginController.php:491
 msgid "Your team access request has been submitted. An admin must approve it before you can log in."
-msgstr "Votre demande d'accès à l'équipe a été envoyée. Un administrateur doit l'approuver avant que vous puissiez vous connecter."
+msgstr "Votre demande d'accès à l'organisation a été envoyée. Un administrateur doit l'approuver avant que vous puissiez vous connecter."
 
 #: src/Controllers/ResourcesCategoriesController.php:33
 msgid "Resource categories"
@@ -1074,15 +1074,15 @@ msgstr "Montrer les supprimés"
 
 #: src/Elabftw/i18n4Js.php:257
 msgid "Show categories from other teams"
-msgstr "Afficher les catégories des autres équipes"
+msgstr "Afficher les catégories des autres organisations"
 
 #: src/Elabftw/i18n4Js.php:258
 msgid "Show owners from other teams"
-msgstr "Afficher les propriétaires des autres équipes"
+msgstr "Afficher les propriétaires des autres organisations"
 
 #: src/Elabftw/i18n4Js.php:259
 msgid "Show status from other teams"
-msgstr "Afficher le statut des autres équipes"
+msgstr "Afficher le statut des autres organisations"
 
 #: src/Elabftw/i18n4Js.php:260
 msgid "Signed by"
@@ -1590,7 +1590,7 @@ msgstr "Une catégorie est nécessaire pour rechercher l'ID personnalisé suivan
 
 #: src/Models/AbstractEntity.php:1763
 msgid "Only the owner or an administrator of the entity team can transfer ownership."
-msgstr "Seul le propriétaire ou un administrateur de l'équipe de l'entité peut transférer la propriété."
+msgstr "Seul le propriétaire ou un administrateur de l'organisation de l'entité peut transférer la propriété."
 
 #: src/Models/AbstractEntity.php:1769
 msgid "You cannot change the team parameter for ownership. Only an administrator can perform cross-team transfers."
@@ -1668,7 +1668,7 @@ msgstr "Aucune réservation n'a été trouvée dans cette récurrence."
 
 #: src/Models/EventsRecurrence.php:253
 msgid "A recurrence cannot span owners, teams or resources."
-msgstr "Une récurrence ne peut pas s'étendre à plusieurs propriétaires, équipes ou ressources."
+msgstr "Une récurrence ne peut pas s'étendre à plusieurs propriétaires, organisations ou ressources."
 
 #: src/Models/ExclusiveEditMode.php:98
 #, php-format
@@ -2030,7 +2030,7 @@ msgstr "Le nouveau mot de passe ne doit pas être identique au mot de passe actu
 
 #: src/Models/Users2Teams.php:124
 msgid "Only a Sysadmin or a user with the \"Can manage users/teams association\" permission can remove a user from a team. Use the \"Is Archived\" property instead to mark them as inactive."
-msgstr "Seul un administrateur système ou un utilisateur disposant de l'autorisation « Peut gérer l'association des utilisateurs et des équipes » peut supprimer un utilisateur d'une équipe. Utilisez plutôt la propriété « Est archivé » pour le marquer comme inactif."
+msgstr "Seul un administrateur système ou un utilisateur disposant de l'autorisation « Peut gérer l'association des utilisateurs et des organisations » peut supprimer un utilisateur d'une organisation. Utilisez plutôt la propriété « Est archivé » pour le marquer comme inactif."
 
 #: src/Params/ContentParams.php:48 src/Params/StepParams.php:44 src/Params/TagParam.php:41
 #, php-format
@@ -2448,7 +2448,7 @@ msgstr "Enregistrer le motif de la suppression du conteneur"
 
 #: src/templates/admin.html:106
 msgid "Users will be asked to select a reason before removing a container from an experiment or resource owned by this team, and it will be recorded in the changelog."
-msgstr "Les utilisateurs seront invités à sélectionner un motif avant de supprimer un conteneur d'une expérience ou d'une ressource appartenant à cette équipe ; ce motif sera consigné dans le journal des modifications."
+msgstr "Les utilisateurs seront invités à sélectionner un motif avant de supprimer un conteneur d'une expérience ou d'une ressource appartenant à cette organisation ; ce motif sera consigné dans le journal des modifications."
 
 #: src/templates/admin.html:111
 msgid "Allow users to create experiments"
@@ -3284,23 +3284,23 @@ msgstr "Montrer moins"
 
 #: src/templates/destroy-user2team-modal.html:6 src/templates/destroy-user2team-modal.html:29
 msgid "Remove user from team"
-msgstr "Retirer l’utilisateur de l’équipe"
+msgstr "Retirer l’utilisateur de l’organisation"
 
 #: src/templates/destroy-user2team-modal.html:18
 msgid "This action removes the association between the user and the team and deletes their API keys for that team. It does not delete the user or their entries."
-msgstr "Cette action supprime le lien entre l'utilisateur et l'équipe et supprime ses clés API pour cette équipe. Elle ne supprime ni l'utilisateur ni ses entrées."
+msgstr "Cette action supprime le lien entre l'utilisateur et l'organisation et supprime ses clés API pour cette organisation. Elle ne supprime ni l'utilisateur ni ses entrées."
 
 #: src/templates/destroy-user2team-modal.html:20
 msgid "Removing a user from a team is not recommended."
-msgstr "Il n'est pas recommandé de retirer un utilisateur d'une équipe."
+msgstr "Il n'est pas recommandé de retirer un utilisateur d'une organisation."
 
 #: src/templates/destroy-user2team-modal.html:21
 msgid "Existing entries owned by this user may disappear from this team's listings while remaining accessible through direct links or the API."
-msgstr "Les entrées existantes appartenant à cet utilisateur pourraient disparaître des listes de cette équipe, tout en restant accessibles via des liens directs ou l'API."
+msgstr "Les entrées existantes appartenant à cet utilisateur pourraient disparaître des listes de cette organisation, tout en restant accessibles via des liens directs ou l'API."
 
 #: src/templates/destroy-user2team-modal.html:22
 msgid "Archive the user in this team instead unless you specifically need to remove the association."
-msgstr "Archivez plutôt l'utilisateur dans cette équipe, sauf si vous devez absolument supprimer cette association."
+msgstr "Archivez plutôt l'utilisateur dans cette organisation, sauf si vous devez absolument supprimer cette association."
 
 #: src/templates/destroy-user2team-modal.html:24
 msgid "Are you sure you want to continue?"
@@ -4808,11 +4808,11 @@ msgstr "Verrouillé"
 
 #: src/templates/permissions-section.html:54
 msgid "Give access to more teams, user groups or users:"
-msgstr "Accorder l'accès à davantage d'équipes, de groupes d'utilisateurs ou d'utilisateurs :"
+msgstr "Accorder l'accès à davantage d'organisations, d’équipes de projet ou d'utilisateurs :"
 
 #: src/templates/permissions-section.html:61 src/templates/permissions-section.html:80
 msgid "Search for teams, user groups or users"
-msgstr "Rechercher des équipes, des groupes d’utilisateurs ou des utilisateurs"
+msgstr "Rechercher des organisations, des équipes de projet ou des utilisateurs"
 
 #: src/templates/permissions-section.html:64
 msgid "User group"
@@ -5548,7 +5548,7 @@ msgstr "Mes modèles d’expérience"
 
 #: src/templates/scope-button.html:13
 msgid "Team experiment templates"
-msgstr "Modèles d’expérience de l’équipe"
+msgstr "Modèles d’expérience de l’organisation"
 
 #: src/templates/scope-button.html:13
 msgid "All experiment templates"
@@ -5560,7 +5560,7 @@ msgstr "Mes modèles de ressources"
 
 #: src/templates/scope-button.html:14
 msgid "Team resource templates"
-msgstr "Modèles de ressources de l’équipe"
+msgstr "Modèles de ressources de l’organisation"
 
 #: src/templates/scope-button.html:14
 msgid "All resource templates"
@@ -5740,7 +5740,7 @@ msgstr "ID (entier) d’une expérience ou d’un élément"
 
 #: src/templates/search-help-modal.html:140
 msgid "Without any owner the entire team will be searched."
-msgstr "Si aucun propriétaire n’est indiqué, la recherche portera sur toute l’équipe."
+msgstr "Si aucun propriétaire n’est indiqué, la recherche portera sur toute l’organisation."
 
 #: src/templates/search-help-modal.html:143
 msgid "Term or Quoted term; Only if Experiment is selected."
@@ -6612,11 +6612,11 @@ msgstr "Autoriser les administrateurs à archiver les utilisateurs"
 
 #: src/templates/sysconfig.html:222
 msgid "Allow Admins to impersonate users of their team"
-msgstr "Autoriser les administrateurs à se faire passer pour les utilisateurs de leur équipe"
+msgstr "Autoriser les administrateurs à se faire passer pour les utilisateurs de leur organisation"
 
 #: src/templates/sysconfig.html:222
 msgid "Admins will be able to see the app as a user of the team where they are Admin sees it, in read-only mode. They will see everything this user can see, including entries visible only to that user. Admins can only impersonate users who are in no other team than the ones where they are Admin, and users with elevated privileges (Admins, Sysadmins) cannot be impersonated by Admins. Sysadmins can always impersonate any user. Every impersonation is recorded in the audit logs."
-msgstr "Les administrateurs pourront voir l’application comme un utilisateur d’une équipe dont ils sont administrateurs, en lecture seule. Ils verront tout ce que cet utilisateur peut voir, y compris les entrées visibles uniquement par lui. Les administrateurs ne peuvent prendre l’identité que des utilisateurs qui n’appartiennent à aucune autre équipe que celles dont ils sont administrateurs. Ils ne peuvent pas prendre l’identité d’utilisateurs disposant de privilèges élevés (administrateurs, administrateurs système). Les administrateurs système peuvent toujours prendre l’identité de n’importe quel utilisateur. Chaque prise d’identité est consignée dans les journaux d’audit."
+msgstr "Les administrateurs pourront voir l’application comme un utilisateur d’une organisation dont ils sont administrateurs, en lecture seule. Ils verront tout ce que cet utilisateur peut voir, y compris les entrées visibles uniquement par lui. Les administrateurs ne peuvent prendre l’identité que des utilisateurs qui n’appartiennent à aucune autre organisation que celles dont ils sont administrateurs. Ils ne peuvent pas prendre l’identité d’utilisateurs disposant de privilèges élevés (administrateurs, administrateurs système). Les administrateurs système peuvent toujours prendre l’identité de n’importe quel utilisateur. Chaque prise d’identité est consignée dans les journaux d’audit."
 
 #: src/templates/sysconfig.html:225
 msgid "Message shown to user after successful external auth but local account provisioning is required"

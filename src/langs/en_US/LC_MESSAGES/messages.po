@@ -287,3 +287,84 @@ msgstr "Select the scope for project teams"
 
 msgid "This setting controls which teamgroups will be listed in the permission settings window."
 msgstr "This setting controls which project teams will be listed in the permission settings window."
+
+msgid "This user cannot be impersonated because their account is not active in any team."
+msgstr "This user cannot be impersonated because their account is not active in any organization."
+
+msgid "This user cannot be impersonated because their account is not active in this team."
+msgstr "This user cannot be impersonated because their account is not active in this organization."
+
+msgid "This user is also in a team where you are not Admin: you cannot impersonate them."
+msgstr "This user is also in an organization where you are not Admin: you cannot impersonate them."
+
+msgid "Could not find team(s) in IDP response!"
+msgstr "Could not find organization(s) in IDP response!"
+
+msgid "Could not find team ID to assign user!"
+msgstr "Could not find organization ID to assign user!"
+
+msgid "Cannot synchronize team(s) from IDP if no value is set for looking up team(s) in IDP response!"
+msgstr "Cannot synchronize organization(s) from IDP if no value is set for looking up organization(s) in IDP response!"
+
+msgid "Invalid team attribute returned by IDP."
+msgstr "Invalid organization attribute returned by IDP."
+
+msgid "Your team access request has been submitted. An admin must approve it before you can log in."
+msgstr "Your organization access request has been submitted. An admin must approve it before you can log in."
+
+msgid "Show categories from other teams"
+msgstr "Show categories from other organizations"
+
+msgid "Show owners from other teams"
+msgstr "Show owners from other organizations"
+
+msgid "Show status from other teams"
+msgstr "Show status from other organizations"
+
+msgid "Only the owner or an administrator of the entity team can transfer ownership."
+msgstr "Only the owner or an administrator of the entity organization can transfer ownership."
+
+msgid "A recurrence cannot span owners, teams or resources."
+msgstr "A recurrence cannot span owners, organizations or resources."
+
+msgid "Only a Sysadmin or a user with the \"Can manage users/teams association\" permission can remove a user from a team. Use the \"Is Archived\" property instead to mark them as inactive."
+msgstr "Only a Sysadmin or a user with the \"Can manage users/organizations association\" permission can remove a user from an organization. Use the \"Is Archived\" property instead to mark them as inactive."
+
+msgid "Users will be asked to select a reason before removing a container from an experiment or resource owned by this team, and it will be recorded in the changelog."
+msgstr "Users will be asked to select a reason before removing a container from an experiment or resource owned by this organization, and it will be recorded in the changelog."
+
+msgid "Remove user from team"
+msgstr "Remove user from organization"
+
+msgid "This action removes the association between the user and the team and deletes their API keys for that team. It does not delete the user or their entries."
+msgstr "This action removes the association between the user and the organization and deletes their API keys for that organization. It does not delete the user or their entries."
+
+msgid "Removing a user from a team is not recommended."
+msgstr "Removing a user from an organization is not recommended."
+
+msgid "Existing entries owned by this user may disappear from this team's listings while remaining accessible through direct links or the API."
+msgstr "Existing entries owned by this user may disappear from this organization's listings while remaining accessible through direct links or the API."
+
+msgid "Archive the user in this team instead unless you specifically need to remove the association."
+msgstr "Archive the user in this organization instead unless you specifically need to remove the association."
+
+msgid "Give access to more teams, user groups or users:"
+msgstr "Give access to more organizations, project teams or users:"
+
+msgid "Search for teams, user groups or users"
+msgstr "Search for organizations, project teams or users"
+
+msgid "Team experiment templates"
+msgstr "Organization experiment templates"
+
+msgid "Team resource templates"
+msgstr "Organization resource templates"
+
+msgid "Without any owner the entire team will be searched."
+msgstr "Without any owner the entire organization will be searched."
+
+msgid "Allow Admins to impersonate users of their team"
+msgstr "Allow Admins to impersonate users of their organization"
+
+msgid "Admins will be able to see the app as a user of the team where they are Admin sees it, in read-only mode. They will see everything this user can see, including entries visible only to that user. Admins can only impersonate users who are in no other team than the ones where they are Admin, and users with elevated privileges (Admins, Sysadmins) cannot be impersonated by Admins. Sysadmins can always impersonate any user. Every impersonation is recorded in the audit logs."
+msgstr "Admins will be able to see the app as a user of the organization where they are Admin sees it, in read-only mode. They will see everything this user can see, including entries visible only to that user. Admins can only impersonate users who are in no other organization than the ones where they are Admin, and users with elevated privileges (Admins, Sysadmins) cannot be impersonated by Admins. Sysadmins can always impersonate any user. Every impersonation is recorded in the audit logs."
